@@ -1,0 +1,192 @@
+{
+  "week": "2026-W47",
+  "range": "2026/11/10–2026/11/16",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：Smartsheet、Notion、monday.com三線同步印證——AI定價正從附加功能走向用量計費的平台基礎結構",
+    "body": "本期（2026/11/10–2026/11/16）執行環境對外部網域的WebFetch請求仍全面回傳DNS層級的環境性阻擋（含對照組en.wikipedia.org），與近幾期情況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均以至少兩個獨立來源核對日期與內容後才決定採用或排除。\n\n本期收錄三則訊號，日期分別落在11/2、11/4、11/9，略早於本期嚴格7天回顧窗口（11/10–11/16），但均為上週（W46）報告未能查證、本週經交叉查證後才確認內容的訊號，故列入本期報告並於各筆訊號中如實標註原始發生日期，避免因上週WebFetch中斷而永久漏報。\n\n- <b>monday.com（11/9）</b>：第三季財報正式公布，AI ARR達3,600萬美元，營收3.775億美元、年增19%，但Q4營收成長指引放緩至約14%；monday agents上線不到兩季已累積逾600萬次互動，淨營收留存率降至約107–108%。這是對上期報告中「monday Frontier服務化策略是否有效」此一待確認事項的直接後續：AI敘事持續強勁，但整體成長已出現放緩訊號。\n- <b>Smartsheet（11/4，ENGAGE 2026）</b>：上週報告查無，本週經多方交叉查證確認此會議確實於11/4舉行且內容未過期——推出新AI產品「vsActual」（串接企業各系統資料、追蹤策略執行落差的AI平台，早期使用已開放，預計2027年初GA），同時將定價模式由單純席位制，轉為「基本費＋彈性credit」的用量計費模式，AI功能、自動化與API串接均會消耗credit。\n- <b>Notion（11/2）</b>：先前已連續多期追蹤的「免費試用→credit計費」轉型（W31、W32、W34曾報導Workers、Custom Agent、使用上限等階段性進展），本週確認已於11/2正式擴及所有既有Business／Enterprise工作區（10/19已先套用於新工作區），每位成員每月內建1,500點credit、不可遞延，超量預設關閉、管理員需手動開啟，額度用盡後可加購（月繳約每1,000點10美元）。這代表Notion的credit計費已從單一功能（Workers／Custom Agent）擴大為適用全平台AI使用量的基礎收費結構，與monday.com、Smartsheet形成同向趨勢。\n\n三則訊號合起來看，呈現一個清晰的跨競品共同主軸：AI功能的計費邏輯正從「免費試用期的行銷工具」或「單一功能的加購選項」，演變為多家競品平台收費結構的常設基礎層——無論是monday.com把AI credit包裝進既有ARR統計、Smartsheet直接把credit制度擴及整個平台定價、還是Notion把credit計費從個別功能擴大到全平台既有客戶，三者方向一致。對Ragic而言，這既是風險也是機會：風險在於客戶可能逐漸適應「用量即成本」的心理預期；機會則在於當競品客戶開始感受用量計費的不確定性與管理負擔時，Ragic可持續強化「一次設定、全公司24/7共用、無需逐筆用量焦慮」的定價與部署敘事對照。\n\n其餘項目本期查無通過收錄門檻的新訊號：Airtable本期查無Agent Permissions正式上線或Fall Release後續進展，仍停留在上期已報導的「即將推出」狀態；Kintone本期僅有cybozu.dev例行維護（流程管理作業說明欄位API、表格欄位行動版樣式API、kintone全體搜尋API正式釋出），屬技術性小幅調整，未達收錄門檻；Odoo 20的Light User授權定價（第三方來源稱約7.9歐元／8.9美元每人每月，引用自Enterprise Subscription Agreement v13）本期雖有較具體的第三方文件佐證，但odoo.com官方pricing頁面本期搜尋仍未能直接命中確切數字，持續列為待確認事項；LLM平台項目（Claude／ChatGPT／Gemini）本期查到的動態（Airtable for ChatGPT整合擴散、ChatGPT／Notion資料庫生成相關第三方教學等）均屬既有整合的延伸轉述，市場論述上未見把這些動作明確拿來跟no-code平台或傳統ERP比較視為取代威脅，依窄篩選量尺本期三家均不收錄，屬正常情況。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證，標語與CTA均與既有基準一致，判定為unchanged；Notion與Airtable兩家的第三方摘要本期再度出現彼此不一致的多種首頁文案描述（Notion出現「Meet the night shift.」等與基準不同的版本；Airtable出現「system of record」與「AI transformed individual work. Airtable transforms teamwork.」等多種互異表述），研判與過去數期相同，可能是不同頁面區塊、地區版本或A/B測試文案交錯被搜尋引擎索引所致，尚無法確認何者為當前首頁主視覺標語本身，本期維持審慎unchanged判定，持續列入下期優先複查。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "AI定價轉骨：功能加購走向用量計費 4/5",
+      "note": "monday.com（AI ARR建立在credit包裝上）、Smartsheet（ENGAGE 2026推出「基本費＋credit」取代純席位制）、Notion（credit計費擴及所有既有Business／Enterprise工作區）三家本週同步印證同一方向：AI功能的計費邏輯正從單一功能加購，演變為平台定價結構的常設基礎層。"
+    },
+    {
+      "label": "定價風向",
+      "value": "三家同步擴大／落地credit與用量計費制",
+      "note": "Smartsheet於ENGAGE 2026導入「基本費＋彈性credit」取代純席位計價；Notion的credit計費自11/2起擴及所有既有Business／Enterprise工作區（每人每月1,500點內建、超量需手動開啟加購）；monday.com Q3財報AI ARR達3,600萬美元，主要來自可重複購買的credit包。Odoo Light User定價仍無官方頁面確認，持續列為待確認。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "Smartsheet ENGAGE 2026：vsActual推出＋定價模式由席位制轉向「基本費＋credit」",
+      "note": "本期attention_index最高（4）：不只是新AI產品，更是定價結構本身的轉型，直接命中Ragic核心戰場中的「AI agent功能與定價」，且涉及整個平台收費邏輯的改變，影響範圍大於單一功能更新。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "強化「無用量計費焦慮、一次設定全公司共用」定價敘事 × 追蹤monday.com AI變現放緩與Smartsheet客戶對用量制的實際反應 × 複查Odoo定價與Notion／Airtable首頁文案",
+      "note": "本期三則訊號共同指向用量計費趨勢，建議Marketing利用此趨勢主打Ragic固定、可預期的定價模式作為對照；Product／R&D持續追蹤monday.com整體成長放緩是否影響其AI投資節奏、Smartsheet客戶對consumption pricing的接受度，以及Odoo、Notion、Airtable三項累積多期的待確認事項。"
+    }
+  ],
+  "signals": [
+    {
+      "comp": "Smartsheet",
+      "date": "2026/11/04",
+      "signal": "Smartsheet於年度客戶大會ENGAGE 2026（11/4）發表新AI產品「vsActual」——串接企業各系統資料、追蹤策略執行與實際落差的AI平台，目前以早期使用（early access）形式開放，官方預計2027年初正式GA。同場並宣布定價模式轉型：由純席位制（per-seat）改為「基本費（base fee）＋彈性credit」的用量計費模式，credit會隨AI功能、自動化（automation）與API串接的實際使用量消耗，並提供早期採用者的用量超額保護（overage protection）與依使用者／功能／方案拆解的用量管理畫面；另同步發表重建後的Table View與支援10萬列的大型工作表。上週（W46）報告因WebFetch環境性中斷未查到此會議內容，本週以官方新聞稿、科技媒體（GeekWire）與產業分析（Futurum Group）三方以上交叉確認後補充收錄。",
+      "theme": "定價模式轉型・AI新品",
+      "read": "這不是單一功能更新，而是Smartsheet對整個平台收費邏輯的結構性調整——把AI功能、自動化與API使用直接綁進用量計費，呼應近期SaaS產業從純席位制走向用量計費的普遍趨勢。vsActual本身則是一個橫跨企業多系統整合資料、由AI自動產出執行落差分析的應用層產品，部署模式偏向需要串接既有企業系統的中大型企業情境，與Ragic「零部署、一人設定」的路線不同，但其治理與稽核機制細節目前尚未公開，仍值得持續觀察。",
+      "impact": "對Ragic有兩層具體動作建議：(1) Marketing／業務可利用Smartsheet由席位制轉向用量計費可能帶來的成本不確定性，主打Ragic定價模式的可預期性與透明度，作為中小企業客群具體比較素材；(2) Product／R&D應持續追蹤vsActual的治理／稽核機制細節是否公開，以及consumption pricing上線後客戶的實際接受度與用量管理畫面設計，作為Ragic自身定價與用量提示功能規劃的參考。",
+      "attention_index": 4
+    },
+    {
+      "comp": "monday.com",
+      "date": "2026/11/09",
+      "signal": "monday.com公布2026年第三季財報：營收3.775億美元、年增19%，non-GAAP營業利益創紀錄達8,940萬美元（利潤率24%）；AI ARR（涵蓋AI credit、agents與vibe等AI產品）達3,600萬美元，主要來自可重複購買的credit包；monday agents上線不到兩個季度已累積逾600萬次互動；50K美元以上ARR客戶數年增26%達5,038家；但Q4營收成長指引放緩至約14%（較Q3的19%明顯趨緩），淨營收留存率亦降至約107–108%。上週（W46）報告因財報電話會議排定於執行時間之後，未能取得內容，本週以官方新聞稿（透過SEC 6-K文件）與財經媒體交叉確認後補充收錄。",
+      "theme": "財報揭露・AI變現放緩訊號",
+      "read": "AI ARR 3,600萬美元相對monday.com整體年化營收（約15億美元規模）仍佔小部分，且Q4成長指引明顯放緩，顯示上期報告中monday Frontier（服務化佈局、派駐工程師協助企業落地AI）這類重投入策略，短期內尚未轉化為整體成長加速的證據；淨留存率走弱也呼應市場對企業銷售週期拉長的觀察。這與Ragic可主打的「零部署、免服務團隊進駐即可落地」敘事形成另一層對照：即使monday.com投入大量服務資源協助企業部署AI，整體成長仍出現放緩訊號，顯示AI能力與定價模式之外，部署門檻本身可能仍是企業採用的實際瓶頸。",
+      "impact": "對Ragic建議：(1) Marketing／PR可引用monday.com AI ARR占比仍小、且整體成長放緩的具體數字，佐證「AI agent功能多寡≠企業真正大規模採用」的論述，強化零部署、免工程進駐的差異化定位；(2) Product／R&D應持續追蹤monday.com下一季度是否調整AI投資節奏或服務化策略方向，以及其credit計費對客戶續約與留存率的實際影響，作為Ragic自身AI定價政策設計的參考基準。",
+      "attention_index": 3
+    },
+    {
+      "comp": "Notion",
+      "date": "2026/11/02",
+      "signal": "Notion先前已分階段推動的「AI功能免費試用→credit計費」轉型（本報告W31、W32、W34曾分別報導Workers代理託管、Custom Agent推理強度設定、Business／Enterprise使用上限等階段性進展），本週確認已於11/2正式擴及所有既有Business／Enterprise工作區（新建工作區已自10/19起套用）。每位成員每月內建1,500點credit、不可遞延至下月；超量使用預設關閉，須由管理員在設定中手動開啟，開啟後可加購，月繳費率約每1,000點10美元（年繳費率第三方來源說法不一致，待確認）。Free／Plus方案不提供credit加購。",
+      "theme": "credit制全面生效",
+      "read": "這代表Notion的credit計費邏輯已從個別新功能（Workers、Custom Agent）的局部試驗，擴大為適用於所有既有Business／Enterprise客戶的全平台AI使用量基礎收費結構，是這條多期追蹤路線的階段性完成點，而非全新戰略方向。與monday.com、Smartsheet本期訊號合看，三家呈現同向的用量計費趨勢；超量預設關閉、需管理員手動開啟的設計，顯示Notion試圖在控制成本與避免客戶因超支而反感之間找平衡。",
+      "impact": "對Ragic建議Product／R&D持續觀察既有客戶對這次全面擴及的實際反應（是否有客戶抱怨或流失、超量加購的實際採用率），並將其作為設計自身AI功能定價與用量提示機制時的參考案例；同時可留意是否有競品因用量計費爭議，出現客戶轉向尋求固定定價替代方案的機會訊號。",
+      "attention_index": 2
+    }
+  ],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>主打「無用量計費焦慮、一次設定全公司共用」定價對照：</b>Smartsheet轉向「基本費＋credit」、Notion credit制全面擴及既有客戶，兩者都可能帶來成本不確定性與用量管理負擔，建議製作具體對照素材（固定定價 vs. 用量計費的成本可預期性），用於業務對話與內容行銷。",
+        "<b>引用monday.com財報數字強化「AI功能多≠大規模採用」論述：</b>monday.com AI ARR僅3,600萬美元、Q4成長指引放緩至14%，可作為佐證素材，強調零部署、免服務團隊進駐才是企業實際落地AI的關鍵，而非單純堆疊AI功能數量。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>追蹤Smartsheet vsActual治理機制與consumption pricing客戶反應：</b>vsActual的權限／稽核設計細節尚未公開，consumption pricing上線後客戶實際接受度與用量管理畫面設計，均值得作為Ragic自身定價與護欄功能規劃的參考。",
+        "<b>Odoo 20 Light User官方定價複查（累積多期待確認）：</b>本期第三方文件提供更具體數字（約7.9歐元／8.9美元每人每月），但odoo.com官方pricing頁面本期仍未能直接查證，下期應優先確認。",
+        "<b>Notion／Airtable首頁文案爭議持續複查：</b>兩家本期搜尋結果再度出現彼此不一致的首頁文案描述，與過去數期狀況相同，下期WebFetch若恢復可用時應優先直接查證原始首頁內容。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "三家同步轉向用量計費：AI monetization正從「功能加購」變成「平台基礎收費結構」",
+      "body": "本期三則訊號表面上分屬三個不同事件——Smartsheet的年度大會新品發表、monday.com的季度財報、Notion的既有客戶轉換生效日——但合起來看指向同一條路徑：AI功能的計費邏輯正從「免費試用期的行銷工具」或「單一新功能的加購選項」，演變為多家競品平台定價結構中常設的基礎層。monday.com把AI credit包裝進官方統計的ARR指標、公開揭露給投資人；Smartsheet直接把「基本費＋credit」當成平台整體定價模式的新預設，而非僅限於AI功能；Notion則是把原本只適用於Workers、Custom Agent等個別功能的credit計費，擴大覆蓋到所有既有Business／Enterprise客戶的整體AI使用量。這種路徑的共同邏輯是：先用免費或大方的額度讓客戶養成依賴，待採用率與資料黏著度提升後，再把AI使用量轉化為可預測、可成長的經常性收入來源。對Ragic而言，這既是客戶心理預期可能隨產業趨勢位移的風險，也是可以主動對照、持續放大定價透明度差異化的機會窗口。",
+      "watch": "後續觀察：Smartsheet consumption pricing上線後的客戶實際採用率與是否出現超額收費爭議；Notion credit制全面擴及既有客戶後是否有明顯的客戶流失或降級訊號；monday.com下一季AI ARR占比是否持續成長，或因整體成長放緩而調整AI定價策略。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "monday.com Q3財報：AI敘事強勁，但整體成長放緩，Frontier服務化策略成效仍待驗證",
+      "body": "上期（W45）報告記錄monday.com在Elevate '26推出monday Frontier——結合管理服務與前線部署工程師、協助企業落地AI的新服務線，當時的判讀重點是「AI能力愈強，愈需要服務團隊進場落地」這一與Ragic零部署定位的對照。本期財報數字提供了這條敘事的第一個量化檢驗點：AI ARR 3,600萬美元相對整體營收規模仍是小比例，而Q4營收成長指引從Q3的19%放緩至約14%，淨留存率同步走弱至107–108%。這組數字本身不能直接歸因於Frontier策略失敗——企業級銷售週期拉長、宏觀環境等因素都可能是成因——但至少說明，大規模投入服務化與人力資源協助客戶導入AI，短期內還沒有轉化為整體成長加速的明確證據。",
+      "watch": "後續觀察：monday.com下一季（Q4，涵蓋年末）財報是否顯示Frontier服務化策略開始帶動成長回升；AI ARR占整體營收比例的季度變化趨勢；以及淨留存率走弱是否會促使monday.com調整其企業級AI定價或服務策略方向。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果本期再度出現多種互異的第三方摘要文案（如「AI transformed individual work. Airtable transforms teamwork.」），與過去數期狀況相同，缺乏對當前首頁的直接截取佐證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；第三方摘要本期出現「Meet the night shift.」等與基準不同的描述，與過去數期「Your AI workspace with built-in agents」等不一致狀況類似，仍缺乏官方首頁直接截取佐證，暫維持unchanged，連續多期列入下期優先複查。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認「AI Work Platform」定位語彙仍為現行品牌敘事，與本期Q3財報揭露的AI敘事一致。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認官方新聞稿用語仍沿用「Intelligent Work Management」核心定位語彙，雖本期ENGAGE 2026發表vsActual與新定價模式，但未發現首頁主標語本身已更動的證據。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋未直接命中kintone.cybozu.co.jp首頁內容，但亦未發現任何足以推翻基準標語的新證據，維持unchanged，建議下期WebFetch恢復時優先複查。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認odoo.com仍沿用「All your business on one platform」標語與「Simple, efficient, yet affordable!」副標，Odoo 20 Light User定價細節雖本期有較具體第三方佐證，但首頁主視覺文案是否已反映新版本內容仍無法確認。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet Unveils vsActual, the AI-Powered Future of Work Execution",
+      "url": "https://www.smartsheet.com/content-center/news/smartsheet-unveils-vsactual-ai-powered-future-work-execution-engage-2026",
+      "note": "Smartsheet官方新聞稿，確認vsActual於ENGAGE 2026（11/4）發表、早期使用開放與預計2027年初GA"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "A year in: Smartsheet CEO Raj Singh bets on a new vision beyond the company's flagship product",
+      "url": "https://www.geekwire.com/2026/a-year-in-smartsheet-ceo-raj-singh-bets-on-a-new-vision-beyond-the-companys-flagship-product/",
+      "note": "GeekWire報導，確認consumption-based pricing（基本費＋credit）模式與vsActual早期使用於11/4上線的細節"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Are Smartsheet Core Platform Fixes Its Real ENGAGE News?",
+      "url": "https://futurumgroup.com/?p=97575",
+      "note": "Futurum Group產業分析，交叉驗證重建後Table View、10萬列大型工作表與consumption pricing模式細節"
+    },
+    {
+      "comp": "monday.com",
+      "title": "monday.com Ltd. - Form 6-K - FY2026 Q3 Results",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001845338/000117891326005085/exhibit_99-1.htm",
+      "note": "monday.com透過SEC 6-K提交的官方第三季財報新聞稿，確認AI ARR 3,600萬美元、營收與利潤數字、Q4指引放緩"
+    },
+    {
+      "comp": "monday.com",
+      "title": "monday.com AI ARR Hits $36M as Q4 Growth Guide Slows to 14%",
+      "url": "https://fourweekmba.com/ai-monday-com-ai-arr-hits-36m-as-q4-growth-guide-slows-to-14/",
+      "note": "財經媒體分析，交叉驗證AI ARR數字、monday agents互動次數與淨留存率變化"
+    },
+    {
+      "comp": "Notion",
+      "title": "Manage your AI credits",
+      "url": "https://notion.com/help/manage-your-ai-credits",
+      "note": "Notion官方說明頁，確認既有Business／Enterprise工作區credit計費於11/2生效、每人每月1,500點內建額度與超量加購機制"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion AI pricing in 2026: plans, credits and the Workers change",
+      "url": "https://www.breeze.pm/articles/notion-ai-pricing",
+      "note": "第三方定價分析文章，交叉驗證credit費率與新舊工作區生效日期差異（新工作區10/19、既有工作區11/2）"
+    },
+    {
+      "comp": "Odoo",
+      "title": "Odoo 20 Light User Explained",
+      "url": "https://oec.sh/blog/odoo-20-light-user-explained",
+      "note": "第三方技術部落格，提供Light User授權約7.9歐元／8.9美元每人每月的具體數字佐證，惟官方odoo.com頁面本期仍未能直接查證"
+    },
+    {
+      "comp": "Kintone",
+      "title": "2026年11月8日 kintone API アップデート情報",
+      "url": "https://cybozu.dev/ja/kintone/news/api-updates/2026-11/",
+      "note": "確認11/8例行維護內容（流程管理作業說明欄位API、kintone全體搜尋API正式釋出），屬技術性小幅調整，未達收錄門檻"
+    }
+  ]
+}
