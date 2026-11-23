@@ -1,0 +1,159 @@
+{
+  "week": "2026-W48",
+  "range": "2026/11/17–2026/11/23",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：Kintone於CYBOZU DAYS 2026發表「プロセスAIエージェント」與全新產品Orito，是本期唯一通過收錄門檻的重大動作；其餘競品本期查無新進展，市場相對平靜",
+    "body": "本期（2026/11/17–2026/11/23）執行環境對外部網域的WebFetch請求仍回傳DNS層級的環境性阻擋（對照組en.wikipedia.org本次測試亦無法解析），與近幾期情況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均以官方來源與至少一則以上獨立媒體報導交叉核對日期與內容後才決定採用或排除。\n\n本期唯一收錄的重大訊號來自Kintone：Cybozu於11/12在千葉幕張メッセ舉辦的年度活動「CYBOZU DAYS JAPAN 2026」Product Keynote中，發表kintone新功能「プロセスAIエージェント（Process AI Agent）」，以及全新產品構想「Orito」。此訊號經官方新聞稿（topics.cybozu.co.jp）與ASCII、Mynavi、Cloud Watch等多家日媒交叉確認，日期與內容一致。\n\n- <b>Kintone（11/12）・プロセスAIエージェント</b>：讓AI以專屬帳號（AIエージェントユーザー）身分加入kintone既有的「流程管理」，可像指定一般使用者一樣將AI指定為某個流程步驟的作業者，由AI與人分工承辦業務流程中的個別節點。設定在kintone內完成，不需額外部署或走個人助理模式。官方預計2027年2月正式銷售，目前推進先行提供。這是繼2026年6月kintone AI正式提供後的下一步，官方論述為「AI從助理進化為共同工作的夥伴」。\n- <b>Kintone（11/12）・Orito（構想發表）</b>：與プロセスAIエージェント同場發表的全新產品構想，定位為連接企業內部系統與雲端服務、在維持既有存取權限的前提下讓AI能在全公司範圍使用的治理／基礎平台，內含「專屬AI助理」與「AIコワーカー」兩種AI代理類型。社長青野慶久表示將把Orito培養為繼kintone之後的第二事業支柱，不排除未來獨立銷售。12/1將先對符合資格（簽約員工數1,000人以上、且事前申請）的部分企業限量發布。\n\n這兩則訊號合看，顯示Cybozu本期的策略動作同時踩中Ragic核心戰場的兩個不同層面：プロセスAIエージェント讓AI直接以「作業者」身分活在kintone既有的流程管理與資料庫之中、免部署、在kintone內設定即可用，方向上與Ragic「原生資料庫整合、零部署」的差異化主張高度重疊，是本期對Ragic最直接相關的訊號；而Orito則是跳出kintone本體、往「企業AI治理與分發基礎設施」方向另闢事業線，與Ragic當前定位重疊度較低，但代表Cybozu願意把AI治理當成獨立產品線經營，值得列為後續觀察重點，而非立即行動項目。兩者均仍處早期／先行提供階段，プロセスAイエージェント「一人配置、全公司受益」與「內建護欄」兩項差異點目前官方論述尚未明確說明，列為待確認。\n\n其餘項目本期查無通過收錄門檻的新訊號：Airtable的Agent Permissions本期搜尋仍停留在Fall Release所述「即將推出（coming soon）」／beta狀態，未查到正式GA公告，與上期報導狀態相同，不重複收錄；Notion本期查到的日韓資料駐留（Enterprise方案）實為今年5月已公告的既有政策，非本期新進展；monday.com查到的「Autopilot Hub」相關頁面經交叉比對應為2025年既有功能、非本期新訊號；Smartsheet本期查無ENGAGE 2026之後的新進展，仍維持上期已報導內容；Odoo本期查到General Atlantic增持股權、估值達約70億歐元的消息，惟各方來源對確切公告日期說法不一（部分指向2026年1月的既有交易），且屬股權／估值面消息，與Ragic核心戰場（no-code資料庫核心、AI agent）重疊度低，本期不列為正式訊號；LLM平台項目（Claude／ChatGPT／Gemini）本期查到的動態多為既有AI app builder分類文章與一般功能延伸討論，市場論述上未見把任何單一動作明確拿來跟no-code平台或傳統ERP比較視為取代威脅，依窄篩選量尺本期三家均不收錄，屬正常情況。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證：Airtable與monday.com兩家本期搜尋結果出現與既有基準不同的候選標語（Airtable出現「Where ideas become infrastructure」、「Humans and agents, on the same page」等多種版本；monday.com出現「You lead. Agents act.」等新版本），但各來源彼此也不一致、且均非可直接驗證的即時截取，研判與過去數期狀況相同、可能是不同頁面區塊或A/B測試文案交錯被索引所致，本期維持審慎unchanged判定，持續列入下期優先複查；其餘四家（Notion、Smartsheet、Kintone、Odoo）本期搜尋結果與既有基準一致，判定unchanged。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "Kintone AI agent原生化 4/5",
+      "note": "本週訊號集中於單一競品（Kintone），非跨競品共同趨勢：CYBOZU DAYS 2026發表的プロセスAIエージェント讓AI以專屬帳號身分直接加入kintone既有流程管理擔任作業者，免部署、在kintone內設定即可用；同場發表的Orito則另闢企業AI治理基礎設施產品線。其餘競品本期查無通過收錄門檻的新進展。"
+    },
+    {
+      "label": "定價風向",
+      "value": "本週無明顯定價動向",
+      "note": "プロセスAIエージェント預計2027年2月銷售，官方尚未公開定價；Orito僅限量先行提供、未提及定價。其餘競品本期無定價相關新動向，上期（Smartsheet、Notion、monday.com三家轉向用量計費）為持續觀察事項，非本期新進展。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "Kintone「プロセスAIエージェント」：AI以專屬帳號加入流程管理擔任作業者",
+      "note": "本期attention_index最高（4）：直接命中Ragic核心戰場中「AI agent部署模式與治理」一項，方向上與Ragic「原生資料庫整合、零部署」主張高度重疊，是本期唯一對Ragic有直接判讀價值的競品動作。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "追蹤Process AI Agent治理細節與正式上市內容 × 觀察Orito作為獨立AI治理產品線的後續發展 × 複查Airtable／monday.com首頁文案與Odoo、Airtable等既有待確認事項",
+      "note": "Product／R&D應優先追蹤Process AI Agent「一人配置、全公司受益」與治理護欄機制是否在2027年2月上市內容中明確說明，以及Orito限量發布後的客戶回饋；Marketing可持續觀察但本期無需立即調整論述；其餘待確認事項（Airtable Agent Permissions GA、Odoo Light User定價、Notion／Airtable首頁文案）維持列管。"
+    }
+  ],
+  "signals": [
+    {
+      "comp": "Kintone",
+      "date": "2026/11/12",
+      "signal": "Cybozu於年度活動「CYBOZU DAYS JAPAN 2026」（11/12–13，千葉幕張メッセ）Product Keynote中發表kintone新功能「プロセスAIエージェント（Process AI Agent）」：讓AI以專屬帳號（AIエージェントユーザー）身分加入kintone既有的「流程管理」，可像指定一般使用者一樣將AI指定為某個流程步驟的作業者，由AI與人分工承辦業務流程中的個別節點，設定在kintone內完成。官方預計2027年2月正式銷售，目前先行提供先進企業試用。此為2026年6月kintone AI正式提供後的下一階段動作。",
+      "theme": "AI agent原生化・流程管理",
+      "read": "與其他競品常見的「個人AI助理」或「需額外安裝的外部agent」模式不同，プロセスAIエージェント是把AI直接編入kintone既有的流程管理機制、以「作業者」身分參與，設定全程在kintone介面內完成——這條路線在「AI活在原生資料庫／workflow裡、免部署、免工程」這幾個面向上，與Ragic的核心差異化主張方向高度接近，屬於真正貼近Ragic戰場的訊號，而非走個人助理模式的非直接威脅。目前官方論述尚未明確說明「一次設定、全公司24/7共用」與治理護欄（權限、稽核範圍）等細節是否到位，須待2027年2月正式銷售內容公開後才能進一步判讀其威脅程度。",
+      "impact": "對Ragic建議Product／R&D優先追蹤：(1) プロセスAIエージェント正式上市時是否說明多人共用與治理護欄機制，若其治理機制不足，可成為Ragic強化「內建護欄、稽核即設定一部分」敘事的對照素材；(2) 持續關注先行提供期間的客戶使用場景（官方與第三方部落格已出現製造業應用案例），評估是否與Ragic在台灣／日本市場的既有客群重疊；(3) Marketing／PR暫不需立即調整論述，但應列入日本市場競品動態的長期觀察清單。",
+      "attention_index": 4
+    },
+    {
+      "comp": "Kintone",
+      "date": "2026/11/12",
+      "signal": "同場發表全新產品構想「Orito」：定位為連接企業內部系統與雲端服務、在維持既有存取權限前提下讓AI能在全公司範圍使用的治理／基礎平台，內含「專屬AI助理」與「AIコワーカー」兩種AI代理類型。社長青野慶久表示將把Orito培養為繼kintone之後的第二事業支柱，不排除未來獨立銷售。預計12/1先對符合資格（簽約員工數1,000人以上、且事前申請）的部分企業限量發布，目前仍屬「構想」發表階段，細節可能調整。",
+      "theme": "新事業線・AI治理平台",
+      "read": "Orito跳出kintone本體範疇，往「企業AI治理與分發基礎設施」方向另闢獨立產品線，顯示Cybozu把AI治理（existing access控制＋全公司AI使用基礎設施）視為可獨立經營的事業機會，而非僅作為kintone附加功能。這與Ragic目前「no-code資料庫＋內建AI agent」一體化的定位重疊度較低，短期不構成直接威脅，但反映市場上已有競品開始把「AI治理層」當成獨立產品線販售，值得列為中長期觀察的市場動向，而非立即行動項目。",
+      "impact": "對Ragic建議Product／R&D列為觀察項目：追蹤12/1限量發布後，受邀企業對Orito「專屬AI助理」與「AIコワーカー」兩種代理類型的實際使用回饋與治理機制細節（例如與既有權限系統的整合深度），作為評估「AI治理層是否可能成為獨立市場」的參考依據；本期不需要對Ragic自身產品線或Marketing論述做出調整。",
+      "attention_index": 3
+    }
+  ],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>本期無需立即調整論述：</b>Kintone本期動作均屬日本市場、先行提供／構想階段，尚未進入可直接比較的商業化內容，建議暫以內部觀察為主，待2027年2月Process AI Agent正式銷售內容公開後再評估是否需要對照素材。",
+        "<b>持續準備「無用量計費焦慮、一次設定全公司共用」定價對照素材：</b>延續前期Smartsheet／Notion／monday.com用量計費趨勢的觀察，持續累積可隨時應用的定價透明度對照內容。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>追蹤Process AI Agent治理細節：</b>2027年2月正式銷售前，持續關注官方是否公開「一人配置、全公司受益」與權限／稽核治理機制的具體設計，判斷其與Ragic核心差異化主張的實際重疊程度。",
+        "<b>觀察Orito限量發布後的客戶回饋：</b>12/1限量發布對象為簽約員工數1,000人以上的大型企業，留意其治理機制設計是否可能延伸影響kintone在台灣、日本中小企業市場的AI敘事。",
+        "<b>既有待確認事項持續列管：</b>Airtable Agent Permissions GA狀態（本期仍為coming soon／beta）、Odoo 20 Light User官方定價頁面確認、Notion／Airtable首頁文案爭議，均延續前期待確認狀態，下期WebFetch若恢復可用應優先直接查證。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "プロセスAIエージェント：AI以「作業者」身分加入既有流程管理，是最貼近Ragic戰場的動作模式",
+      "body": "過去幾期報告中，多家競品的AI agent功能多走「個人助理」或「需額外安裝、串接外部系統」的路線（例如需要走API層串接企業既有系統的agent產品），這類模式依本報告判讀規則，屬於與Ragic路線不同、非直接威脅。プロセスAイエージェント的設計方式明顯不同：它不是另一個需要安裝或配置的外部工具，而是直接編入kintone既有的「流程管理」機制，以「AIエージェントユーザー」這個專屬帳號身分、像指定一般同仁一樣被指定為某個流程節點的作業者，設定全程在kintone介面內完成。這條路線在「AI活在原生資料庫／workflow裡」與「免部署、免額外工程、非工程師可設定」兩個面向上，方向與Ragic的核心差異化主張相當接近，是本報告近期少見、真正貼近Ragic戰場定位的競品動作，而非常見的「功能堆疊式」AI更新。目前仍缺乏官方對「一次設定、全公司24/7共用」與「治理護欄是否是設定的一部分（而非額外工程）」兩項的明確說明，這兩點恰好是判斷其威脅程度高低的關鍵分水嶺。",
+      "watch": "後續觀察：2027年2月正式銷售時是否公開定價模式（席位制／用量制／加購制）；官方是否說明多人共用與權限治理機制的具體設計；先行提供期間是否出現具體客戶案例可供交叉比對其實際部署門檻。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "Orito：Cybozu把「企業AI治理基礎設施」當成繼kintone之後的第二事業支柱來經營",
+      "body": "Orito與プロセスAイエージェント同場發表，但性質截然不同：它不是kintone的新功能，而是一個獨立構想中的產品，定位為連接企業內部系統與雲端服務、在維持既有存取權限前提下讓AI能在全公司範圍使用的治理層，內含「專屬AI助理」與「AIコワーカー」兩種代理類型。社長青野慶久公開表示要把它培養為kintone之後的第二事業支柱，甚至不排除未來獨立銷售，顯示這不是邊緣性的實驗性功能，而是公司層級的戰略投資方向。對Ragic而言，這代表market上已經出現把「跨系統AI使用治理」當成可獨立定價、獨立經營的產品類別的先例，雖然目前與Ragic「no-code資料庫＋內建AI agent」一體化定位的重疊度不高（Orito聚焦跨系統治理、非資料庫建構本身），但若Orito未來發展成熟並獨立銷售，可能會重新定義企業客戶對「AI治理」該不該是平台內建功能、還是獨立採購項目的既有認知，值得列入中長期戰略觀察清單。",
+      "watch": "後續觀察：12/1限量發布（僅限簽約員工數1,000人以上且事前申請的企業）後的實際客戶回饋與功能完整度；Orito是否如社長所述走向獨立銷售路線；其治理機制設計是否公開足夠細節以評估與Ragic「內建護欄」差異化主張的對照關係。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果本期出現多種與基準不同的候選標語（如「Where ideas become infrastructure」、「Humans and agents, on the same page」），但各來源彼此亦不一致、均非可直接驗證的即時截取，與過去數期狀況相同，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認「AI workspace」語彙仍為現行品牌敘事主軸之一，惟不同頁面／地區版本仍出現多種措辭差異，與過去數期狀況相同，暫維持unchanged。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果本期出現新候選標語「You lead. Agents act.」（產品頁面），但無法確認是否為首頁主標語或僅為子頁文案，與基準並存，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認「Intelligent Work Management」仍為官方品牌用語主軸，與既有基準一致。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；儘管本期Cybozu於CYBOZU DAYS 2026發表Process AI Agent與Orito等重大產品動態，但本期搜尋未發現kintone.cybozu.co.jp首頁主標語或CTA已隨之更動的證據，維持unchanged，建議下期WebFetch恢復時優先直接查證。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果確認odoo.com仍沿用「All your business on one platform」標語，與既有基準一致。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、kintone 新機能「プロセスAIエージェント」提供開始および新製品「Orito」の構想を発表",
+      "url": "https://topics.cybozu.co.jp/news/2026/11/12-19565.html",
+      "note": "Cybozu官方新聞稿，確認11/12於CYBOZU DAYS JAPAN 2026發表プロセスAIエージェント與Orito構想，含2027年2月銷售預計時程與Orito 12/1限量發布對象"
+    },
+    {
+      "comp": "Kintone",
+      "title": "【Cybozu Days Japan2026 Day 1】Product Keynote速報まとめ！プロセスAIエージェントから衝撃の新プロダクト「Orito」まで",
+      "url": "https://note.com/shima_kintone/n/n379dc4882a77",
+      "note": "現場參與者第一手速報，交叉驗證プロセスAIエージェントの機制（AIエージェントユーザー身分加入流程管理）與Orito兩種代理類型設計細節"
+    },
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、AIをチームの一員として業務に組み込むkintoneの新機能「プロセスAIエージェント」を提供",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2156056.html",
+      "note": "Cloud Watch報導，交叉驗證プロセスAIエージェント設定方式與官方論述（AI從助理進化為共同工作夥伴）"
+    },
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、人とAIを管理する新製品「Orito」発表　kintoneに次ぐ柱へ",
+      "url": "https://news.mynavi.jp/techplus/article/20261113-5309790/",
+      "note": "Mynavi報導，交叉驗證社長青野慶久將Orito定位為繼kintone之後第二事業支柱的發言，與12/1限量發布對象條件"
+    },
+    {
+      "comp": "Airtable",
+      "title": "Fall Release: Omni 2.0, Airtable Canvas, a bigger MCP, agent audit logs, and upcoming agent permissions",
+      "url": "https://community.airtable.com/announcements-6/fall-release-omni-2-0-airtable-canvas-a-bigger-mcp-agent-audit-logs-and-upcoming-agent-permissions-48850",
+      "note": "確認Airtable Agent Permissions本期仍為「即將推出」狀態，未查到正式GA公告，與上期報導狀態相同"
+    }
+  ]
+}
