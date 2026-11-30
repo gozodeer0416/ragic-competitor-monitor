@@ -1,0 +1,152 @@
+{
+  "week": "2026-W49",
+  "range": "2026/11/24–2026/11/30",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：七個追蹤項目本期均查無通過收錄門檻的新訊號，延續近期相對平靜的觀測週期；Kintone「Orito」12/1限量發布為下週觀察重點",
+    "body": "本期（2026/11/24–2026/11/30）執行環境對外部網域的WebFetch請求仍回傳DNS層級的環境性阻擋（對照組en.wikipedia.org本次測試亦無法解析），與近幾期情況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均嘗試以至少兩個獨立來源核對日期與內容後才決定採用或排除；逐一查核七個追蹤項目後，本期沒有任何一則新進展達到收錄門檻。\n\n各項目查核結果：\n\n- <b>Airtable</b>：本期查無官方newsroom或社群公告新條目。上期（W48）已確認的Agent Permissions狀態（仍為「即將推出」）本期查無GA公告，與上期狀態相同，不重複收錄。10/12 Bending Spoons對Airtable團隊的裁員為舊聞，本期無後續細節。首頁文案部分，搜尋結果出現「Don't just ask AI. Deploy it.」等候選標語，但來源為頁面title標籤或不同子頁，與既有基準「Airtable is the system of record for your workflows, data, and agents」不一致、也未能直接截取首頁驗證，判定證據不足以推翻基準，暫維持unchanged。\n- <b>Notion</b>：notion.com/releases本期查無新條目，最新仍為10/19的Agents更新（更強的Notion Agents、BYOK、AI Command Center「即將推出」、新credit制），均為已報導過的舊進展。首頁標語本期經直接搜尋確認仍為「The AI workspace that works for you.」，與既有基準一致，較上兩期的間接佐證更為確定。\n- <b>monday.com</b>：官方「What's new」、社群公告與開發者changelog本期查無新功能條目。Sidekick／Vibe／Agent Factory三項指定關鍵字本期搜尋結果均為5月至9月間已發表的舊內容（Sidekick轉為AI入口、Vibe自然語言建app、Agent Factory agent builder），無新進展。首頁文案候選版本持續不一致（出現「Made for work, designed to love」等與基準不同的無日期快取版本），暫維持unchanged。\n- <b>Smartsheet</b>：officialrelease notes最新條目為11/19（AI建立內容時可指定既有workspace），日期落在上期（W48）範圍之前且屬細瑣功能調整，不符收錄門檻，亦非本期新進展，故不收錄。ENGAGE 2026（vsActual、AI agents與security advancements）為11/4舊聞，本期查無後續公告。首頁標語直接搜尋確認仍為「Intelligent Work Management with AI at its core」，與基準一致。\n- <b>Kintone</b>：上期（W48）已報導的「プロセスAIエージェント」與「Orito」構想（11/12 CYBOZU DAYS JAPAN 2026發表）本期查無新增細節，不重複收錄。唯一與時程相關的新資訊是Orito將於12/1（即本報告執行日次日）起對符合資格的部分企業限量發布——因發布動作本身尚未落在本期lookback範圍內，本期不收錄為正式訊號，但列為下期優先追蹤項目。首頁標語本期搜尋未能直接命中kintone.cybozu.co.jp最新內容，亦未發現推翻基準「みんな、つくれる。」的證據，暫維持unchanged，建議下期（Orito限量發布後）優先複查首頁是否隨之調整文案。\n- <b>Odoo</b>：odoo.com官方release notes本期查無新條目，Odoo 20（9月發表）GA狀態與計價細節持續僅能取得第三方轉述佐證，與前幾期狀況相同；General Atlantic增持股權、估值達約70億歐元的消息因各方公告日期說法不一（部分指向以往交易），本期仍不列為正式訊號。首頁標語直接搜尋確認odoo.com仍沿用「All your business on one platform.」，與基準一致。\n- <b>LLM平台（Claude／ChatGPT／Gemini）</b>：本期查到的候選動態（如Google Sheets canvas讓Gemini把試算表轉為互動mini-app，並有第三方報導將其定位為對Airtable、Notion的競爭）經查證為8/13已發表的舊功能，非本期新進展；本期亦查無任何新動作被市場明確拿來跟no-code平台或傳統ERP比較視為取代威脅，依窄篩選量尺本期三家均不收錄，屬正常情況。\n\n判讀：本期延續近兩個月以來「活動後消化期」的觀測模式——10月下旬至11月中旬（monday Elevate '26、Airtable Fall Release、Smartsheet ENGAGE 2026、Kintone CYBOZU DAYS 2026）的密集發布潮後，各競品官方管道本期普遍進入沉寂期，僅Kintone因Orito限量發布時程逼近而有後續動作可期。對Ragic而言，本期是適合盤點累積待確認事項、而非追熱點的窗口，建議優先準備好因應12/1 Orito限量發布後第一波市場回饋的判讀框架。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證：Notion、Smartsheet、Odoo三家本期均取得對官方首頁內容的直接搜尋確認，與既有基準一致；Airtable、monday.com兩家本期搜尋仍出現與基準不一致的候選標語，但均缺乏可直接截取首頁驗證的佐證，暫維持unchanged並持續列入下期優先複查；Kintone因重大產品發表後尚待確認首頁是否跟進調整，亦列入下期優先複查。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "訊號真空・七項皆無新進展",
+      "note": "七個追蹤項目（Airtable、Notion、monday.com、Smartsheet、Kintone、Odoo、LLM平台窄篩選項目）本期經WebSearch多輪交叉查證均查無通過收錄門檻的新進展，延續10月下旬至11月中旬密集發布潮之後的消化期模式。"
+    },
+    {
+      "label": "定價風向",
+      "value": "本週無明顯定價動向",
+      "note": "七個追蹤項目本週均無新定價相關動作或公告；Odoo 20傳聞中的新計價模式與Smartsheet用量計費等既有觀察事項持續缺乏官方頁面佐證，列入下期優先複查，非本期新進展。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "本週無收錄訊號",
+      "note": "本期沒有任何訊號達到收錄門檻，故無attention_index可排序。下期優先追蹤：Kintone「Orito」12/1限量發布後的首波企業回饋與治理機制細節，以及kintone首頁文案是否隨CYBOZU DAYS 2026發表內容更新。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "備妥Orito回饋判讀框架 × 盤點累積待確認事項",
+      "note": "Product／R&D應優先備妥評估框架以因應12/1 Orito限量發布後的市場回饋，並複查Airtable Agent Permissions GA狀態、Odoo 20官方計價頁面、Airtable／monday.com首頁候選標語等累積待確認事項；Marketing／PR本期無需立即調整論述，可利用空檔整理「零部署、一人設定全公司共用」對照素材備用。"
+    }
+  ],
+  "signals": [],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>備妥Orito對照論述素材：</b>Kintone「Orito」將於12/1限量發布，建議提前整理Ragic「零部署、一人設定全公司共用、內建護覆」差異化論述草稿，待首波企業回饋公開後可快速對照回應，不需等到下期才開始準備。",
+        "<b>持續整理既有觀察素材：</b>延續前期Smartsheet／Notion／monday.com用量計費趨勢的觀察，持續累積可隨時應用的定價透明度對照內容；本期無新熱點需要立即回應。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>追蹤Orito限量發布後的首波回饋：</b>12/1起對符合資格（簽約員工數1,000人以上且事前申請）的企業限量發布，下期應優先查證受邀企業對「專屬AI助理」與「AIコワーカー」兩種代理類型的實際使用回饋與治理機制細節。",
+        "<b>複查kintone首頁文案：</b>CYBOZU DAYS 2026發表Process AI Agent與Orito已逾兩週，kintone.cybozu.co.jp首頁本期查無變動證據，但亦未能直接截取驗證，下期WebFetch若恢復可用應優先直接查證是否已調整文案以反映新產品線。",
+        "<b>既有待確認事項持續列管：</b>Airtable Agent Permissions GA狀態（連續多期為coming soon／beta）、Odoo 20官方pricing頁面GA狀態與計價細節、Airtable／monday.com首頁候選標語爭議，均延續前期待確認狀態，下期應優先直接查證。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "Kintone「Orito」12/1限量發布：發表與上線之間的時間差，是本次收錄判讀的分水嶺",
+      "body": "Orito於11/12 CYBOZU DAYS JAPAN 2026同場發表「構想」，但實際限量發布時程訂在12/1——剛好落在本期（2026/11/24–2026/11/30）lookback範圍的次日。這類「發表在前、動作在後」的競品公告在判讀上需要特別處理：若把12/1尚未發生的發布動作本身當成本期訊號收錄，會混淆「構想發表」與「實際動作」兩個不同性質的事件，也會與上期（W48）已報導的11/12發表訊號重疊。本期選擇不重複收錄11/12發表內容，也不預先收錄尚未發生的12/1限量發布，而是把後者列為下期觀察重點——這樣的處理方式可以確保每則訊號對應到真正發生、可查證的具體事件，而非提前反應尚未落地的計畫。",
+      "watch": "後續觀察：12/1限量發布後，受邀企業（簽約員工數1,000人以上且事前申請）對Orito兩種代理類型（專屬AI助理／AIコワーカー）的實際回饋；Cybozu官方是否在發布後公開更多治理機制與既有權限整合的技術細節。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "Airtable與monday.com首頁標語連續多期出現「候選版本不一致」，反映定位觀察在WebFetch不可用時的方法論限制",
+      "body": "本期與過去數期相同，Airtable、monday.com兩家競品的首頁標語搜尋結果持續出現與既有基準不同的候選版本（例如Airtable的「Don't just ask AI. Deploy it.」、monday.com的「Made for work, designed to love」），但這些候選版本彼此之間也互不一致，且多數來源是頁面的title標籤、快取片段或不同子頁內容，而非可直接驗證的首頁即時截取。在WebFetch環境性中斷、無法直接截圖或抓取即時HTML的限制下，單靠WebSearch交叉比對很難分辨這類差異是真的首頁改版、A/B測試文案輪替，還是搜尋引擎索引到的歷史快取或非首頁內容。本報告的處理原則是：沒有足夠把握推翻基準時，寧可維持unchanged並如實記錄候選版本，也不要用單一間接證據判定「已變動」而誤導判讀。",
+      "watch": "後續觀察：持續列入下期優先複查清單；若WebFetch恢復可用，應優先對Airtable、monday.com首頁做直接截取驗證，一次性解決連續多期懸而未決的狀態。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果出現「Don't just ask AI. Deploy it.」等候選標語，但來源疑為title標籤或子頁、非首頁即時截取，與基準不一致也無法直接驗證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認notion.com主要英文版頁面標語仍為「The AI workspace that works for you.」，與既有基準一致，較前兩期的間接佐證更為確定。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果出現「Made for work, designed to love」等無日期快取版本，與基準不完全一致但無法確認是否為當前首頁內容，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認smartsheet.com首頁標語仍為「Intelligent Work Management with AI at its core」，與既有基準一致。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋未能直接命中kintone.cybozu.co.jp最新首頁內容，亦未發現推翻基準的證據，暫維持unchanged；CYBOZU DAYS 2026發表Process AI Agent與Orito已逾兩週，建議下期（尤其Orito 12/1限量發布後）優先直接複查首頁是否已反映新產品線。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認odoo.com首頁仍沿用「All your business on one platform.」與「Simple, efficient, yet affordable!」副標，與既有基準一致。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Airtable",
+      "title": "Fall Release: Omni 2.0, Airtable Canvas, a bigger MCP, agent audit logs, and upcoming agent permissions",
+      "url": "https://community.airtable.com/announcements-6/fall-release-omni-2-0-airtable-canvas-a-bigger-mcp-agent-audit-logs-and-upcoming-agent-permissions-48850",
+      "note": "確認Airtable Agent Permissions本期仍為「即將推出」狀態，未查到正式GA公告，與上期報導狀態相同"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion Releases — 2026-10-19",
+      "url": "https://www.notion.com/releases/2026-10-19",
+      "note": "確認Notion最新官方release條目仍為10/19的Agents更新（AI Command Center列為即將推出），本期查無新條目"
+    },
+    {
+      "comp": "monday.com",
+      "title": "AI 2026: what's new and what's coming",
+      "url": "https://community.monday.com/announcements-updates/post/ai-2026-what-s-new-and-what-s-coming-e3eAFIThvO1cust",
+      "note": "確認Sidekick／Vibe／Agent Factory本期查無新進展，內容仍為先前已發表版本"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet Release Notes — Smartsheet EU",
+      "url": "https://www.smartsheet.com/content-center/product-news/release-notes/smartsheet-eu",
+      "note": "確認最新release notes條目為11/19（AI建立內容時可指定既有workspace），日期落在本期lookback範圍之前且屬細瑣功能調整，不符收錄門檻"
+    },
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、kintone 新機能「プロセスAIエージェント」提供開始および新製品「Orito」の構想を発表",
+      "url": "https://topics.cybozu.co.jp/news/2026/11/12-19565.html",
+      "note": "確認Orito預計12/1起對符合資格企業限量發布，本期（執行日11/30）尚未發生，列為下期追蹤項目，不重複收錄11/12發表訊號"
+    },
+    {
+      "comp": "Odoo",
+      "title": "Odoo — All your business on one platform",
+      "url": "https://www.odoo.com",
+      "note": "確認odoo.com首頁標語本期與既有基準一致；Odoo 20官方release notes與pricing頁面本期搜尋仍未能直接命中GA狀態與計價細節"
+    },
+    {
+      "comp": "LLM",
+      "title": "Bring your spreadsheet data to life with Sheets canvas",
+      "url": "https://blog.google/products-and-platforms/products/workspace/sheets-canvas-for-google-sheets-spreadsheets/",
+      "note": "確認Google Sheets canvas（Gemini把試算表轉為互動mini-app，部分報導將其定位為對Airtable/Notion的競爭）為8/13已發表的舊功能，非本期新進展，故不收錄"
+    }
+  ]
+}
