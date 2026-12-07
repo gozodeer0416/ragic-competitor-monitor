@@ -1,0 +1,195 @@
+{
+  "week": "2026-W50",
+  "range": "2026/12/01–2026/12/07",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：Smartsheet「Claude Auto-Connect」與kintone「Orito」限定上線，共同指向「AI治理與分發入口」成為新戰場",
+    "body": "本期（2026/12/01–2026/12/07）執行環境對外部網域的WebFetch請求再次回傳DNS層級的環境性阻擋（對照組en.wikipedia.org本次測試亦無法解析），與近幾期情況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均以至少兩個獨立來源核對日期與內容後才決定採用或排除。\n\n各項目查核結果：\n\n- <b>Airtable</b>：本期查無官方newsroom或社群公告新條目，Agent Permissions仍為「即將推出」狀態，未查到GA公告，與上期狀態相同，不重複收錄。10月裁員為舊聞，本期無後續細節。首頁文案候選版本持續不一致（「Don't just ask AI. Deploy it.」等候選標語與基準不符，但無法直接截取首頁驗證），暫維持unchanged。另查到12/14、12/15有Airtable主辦的grant management與「Claude + Airtable」行銷webinar預告，屬未來活動非本期訊號，不收錄。\n- <b>Notion</b>：notion.com/releases本期查無新條目，10月的credit制度、BYOK alpha、AI Command Center「即將推出」均為已報導過的舊進展。首頁搜尋確認目前頁面同時帶有頁面標題「Where teams and agents Think together.」與主標語「The AI workspace that works for you.」，兩者並存於同一版本、非前後更替關係，與既有基準一致，暫維持unchanged。\n- <b>monday.com</b>：官方「What's new」、社群公告與開發者changelog本期查無新功能條目。Sidekick／Vibe／Agent Factory三項指定關鍵字本期搜尋結果仍為先前已發表版本，無新進展。首頁標語搜尋未能直接命中精確字串，相關產品頁出現「You lead. Agents act.」等候選文案，但缺乏首頁即時截取佐證，暫維持unchanged。\n- <b>Smartsheet</b>：本期查到新進展——Smartsheet於12/1起為Claude Team／Enterprise組織推出「Claude Auto-Connect」正式上線，由IT管理員一次授權後，全組織成員即可免個人登入直接在Claude中使用Smartsheet，且既有角色權限、分享控管與稽核記錄全數延續。此為繼2月MCP連接器、3月MCP Server GA、11月Claude互動式連接器之後，雙方整合的第四次加深，達收錄門檻，列為本期訊號。首頁標語直接搜尋確認仍為「Intelligent Work Management with AI at its core」，與基準一致，維持unchanged。\n- <b>Kintone</b>：上期（W49）列為下期觀察重點的「Orito」限定發布，本期確認已如期於12/1啟動——針對簽約員工數1,000人以上且事前申請獲選的企業開放，為Cybozu近15年來首個獨立新產品線，定位為跨系統身分管理與AI工具治理平台。因為是計畫中動作首次實際落地、且引發產業對「企業AI治理層」商業模式的具體討論，達收錄門檻，列為本期訊號。首頁標語本期搜尋未能直接命中kintone.cybozu.co.jp最新內容，亦未發現推翻基準「みんな、つくれる。」的證據，暫維持unchanged。\n- <b>Odoo</b>：odoo.com官方release notes本期查無新條目，Odoo 20 GA狀態與計價細節持續僅能取得第三方佐證。General Atlantic增持股權、估值約70億歐元一事確認為1月交易，非本期新進展，不列入。首頁標語直接搜尋確認odoo.com仍沿用「All your business on one platform.」，與基準一致。\n- <b>LLM平台（Claude／ChatGPT／Gemini）</b>：本期查無任何新動作被市場明確拿來跟no-code平台或傳統ERP比較視為取代威脅。11月發表的Claude Sheets、Cowork互動式連接器（含Notion、Smartsheet、monday.com開啟方式）為舊進展，本期查無後續延伸；Gemini Enterprise的no-code workflow builder亦為既有功能，分析師評論聚焦其企業AI平台定位，未見明確將其對標Airtable或Notion的論述。依窄篩選量尺本期三家均不收錄，屬正常情況。\n\n判讀：本期兩則收錄訊號表面主題不同（商業整合 vs. 獨立治理產品），但指向同一條軸線——同業正把「企業如何在導入AI時維持既有權限與稽核不中斷、且不需要員工逐一申請授權」當成獨立可強調、甚至可收費的戰場，而不只是比拼agent功能本身。Smartsheet選擇透過外部LLM連接器的「分發端」做到這件事；Cybozu選擇另立產品在「治理端」做到這件事。兩者都與Ragic「零部署、一人設定全公司用、內建護欄」的核心敘事高度相關，但也都是以外加一層（連接器或獨立治理產品）的方式達成，而非像Ragic一樣把治理直接做進原生agent的設定流程裡——這是本期可以強化對照的論述切口。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證：Smartsheet、Odoo、Notion三家取得對官方頁面內容的直接搜尋確認，與既有基準一致；Airtable、monday.com兩家持續出現與基準不一致的候選標語，但均缺乏可直接截取首頁驗證的佐證，暫維持unchanged並持續列入下期優先複查；Kintone因Orito上線後尚待確認首頁是否跟進調整，亦列入下期優先複查。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "治理與分發入口成新戰場 4/5",
+      "note": "Smartsheet「Claude Auto-Connect」GA與kintone「Orito」限定上線，分別從分發端與治理端切入「企業導入AI時如何維持既有權限與稽核不中斷」這道題，是本期唯二收錄訊號的共同主軸。"
+    },
+    {
+      "label": "定價風向",
+      "value": "本週無明顯定價動向",
+      "note": "七個追蹤項目本週均無新定價相關動作或公告；Smartsheet Claude Auto-Connect沿用既有方案門檻（Business／Enterprise／Advanced Work Management）不涉及加價，Orito尚未公開定價資訊，均非本期新定價動向。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "Smartsheet「Claude Auto-Connect」正式上線",
+      "note": "IT一次授權、全員免登入即用、既有權限與稽核全數延續，是本期與Ragic核心戰場（零部署、一人設定全公司用、內建護欄）重疊度最高的訊號。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "強化「原生內建治理、免外加連接器」敘事 × 持續觀察Orito治理模式外溢效應",
+      "note": "Marketing／PR應把握Smartsheet與Orito都需要「外加一層」才能達成的治理效果，對照Ragic原生即內建的差異；Product／R&D應追蹤Smartsheet是否複製auto-connect模式到其他LLM連接器，以及Orito後續是否下放至中小企業客群。"
+    }
+  ],
+  "signals": [
+    {
+      "comp": "Smartsheet",
+      "date": "2026/12/01",
+      "signal": "Smartsheet宣布「Claude Auto-Connect」正式上線，供Claude Team／Enterprise組織使用：管理員在Admin Center完成一次授權後，組織內所有核准成員即可免個人登入、免逐一同意畫面，直接在Claude中存取Smartsheet；既有角色權限、分享控管與稽核記錄全數延續。此為繼2026年2月首個Claude MCP連接器、3月MCP Server正式商用、11月成為Claude互動式連接器首批夥伴之後，雙方整合深度的第四次加深。",
+      "theme": "MCP分發・零部署授權",
+      "read": "Smartsheet持續把「成為LLM應用裡最好用的資料來源」當成差異化戰場，從單純的MCP連接器，進化到IT可中控、全員即時啟用、且不中斷既有治理機制的「分發層」整合——這等於是用外部LLM應用的連接器，模擬出「一次設定、全公司共用、治理不斷鏈」的效果。",
+      "impact": "這與Ragic「零部署、一人設定全公司受益、內建護欄」三個差異化重點高度重疊，但Smartsheet是透過外加連接器搭上外部LLM應用才達成，而非自身原生agent本就具備。建議Marketing／PR可用「原生內建、不需外部LLM訂閱即可達成同等治理層級」做對照論述；Product／R&D應評估這種「分發即護城河」打法是否該納入Ragic自身MCP與多LLM整合策略的參考。",
+      "attention_index": 4
+    },
+    {
+      "comp": "Kintone",
+      "date": "2026/12/01",
+      "signal": "Cybozu於11/12 CYBOZU DAYS JAPAN 2026發表構想的新產品「Orito」，如期於12/1對符合資格（簽約Cybozu產品、員工數1,000人以上且事前申請獲選）的企業展開限定發布。Orito獨立於kintone本身，定位為跨系統身分管理與AI工具治理平台，讓企業在既有存取權限不變的前提下導入AI；為Cybozu近15年來首個全新獨立產品線，提供專屬AI助理與AIコワーカー兩種代理類型。",
+      "theme": "AI治理・識別管理",
+      "read": "Cybozu選擇不把治理機制直接做進kintone的設定流程，而是另立一個瞄準大型企業IT部門、近似Okta式身分治理服務的獨立產品，顯示同業已把「企業導入AI代理前，先解決治理與存取控管」視為可獨立發展、甚至可收費的戰場，而不只是kintone既有AI功能的附屬選項。首波僅限千人以上大型企業且需事前申請，可能待產品成熟後才會下放到中小企業市場（待確認）。",
+      "impact": "短期內因受邀門檔高，不直接進入Ragic主力的中小企業客群，但反映出「AI治理層」作為獨立戰場的趨勢值得持續觀察。建議Product／R&D追蹤Orito後續開放範圍與是否整合回kintone本體；若趨勢成形，可強化Ragic「配置時即內建護欄、不需另外採購治理層產品」的論述優勢。",
+      "attention_index": 3
+    }
+  ],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>強化「原生治理、免外加連接器」敘事：</b>Smartsheet透過Claude Auto-Connect達成的「IT一次設定、全員即用、既有權限不中斷」效果，Ragic可強調同等治理層級本就內建於原生agent設定流程中，不需額外訂閱外部LLM應用或疌加連接器，縮短「分發即護城河」的論述差距。",
+        "<b>借Orito驗證準備中小企業對照素材：</b>Orito首波僅服務千人以上大型企業，可視為市場驗證「企業確實需要AI治理層」的訊號，Ragic可借此強調同一套零部署邏輯在中小企業也能直接使用，不需要像Orito一樣另立大型治理產品才能達成。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>複查Smartsheet其他LLM連接器進度：</b>下期應確認Smartsheet是否把auto-connect模式複製到ChatGPT、Gemini等連接器，評估這種「多入口同步分發」模式對Ragic MCP整合策略的參考價值。",
+        "<b>追蹤Orito後續開放範圍：</b>下期優先查證Orito限定發布後的首波使用狀況、治理機制技術細節，以及是否有時間表將服務下放到中小企業客群或整合回kintone本體。",
+        "<b>既有待確認事項持續列管：</b>Airtable Agent Permissions GA狀態（連續多期為coming soon）、Airtable／monday.com首頁候選標語爭議，均延續前期待確認狀態，下期應優先直接查證。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "Smartsheet「Claude Auto-Connect」：從MCP連接器到免個人授權全員即用，是「分發即護城河」的具體案例",
+      "body": "自2026年2月推出首個Claude MCP連接器以來，Smartsheet已連續四度強化與Claude的整合深度——3月MCP Server正式商用、11月成為Claude互動式連接器首批夥伴（可直接在Claude裡開啟Smartsheet介面編輯）、12月1日再推出Auto-Connect，讓IT管理員一次設定即可讓全組織成員免個人登入即可在Claude中使用Smartsheet，同時延續既有角色權限、稽核與分享控管機制。這種「IT中控授權、全員即時啟用、原有治理機制不中斷」的模式，恰好對應Ragic主打的「零部署、一人設定全公司用、內建護欄」三個差異化重點——只不過Smartsheet是透過外部LLM應用的連接器達成，而非自身原生agent本就具備。",
+      "watch": "後續觀察：Smartsheet是否持續把這種「分發即護城河」策略複製到ChatGPT、Gemini等其他LLM連接器；以及Ragic在「不需外部LLM訂閱即可原生達成同等治理層級」的論述是否需要更明確的對照素材。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "kintone「Orito」12/1限定上線：治理平台脫離kintone本體，瞄準大型企業AI存取控管市場",
+      "body": "Orito於11/12構想發表後，如期在12/1對符合資格（簽約員工數1,000人以上且事前申請）的企業展開限定發布，是Cybozu近15年來首次推出的獨立新產品線，定位為跨系統身分與AI工具治理平台，而非kintone本身的功能擴充。產業評論多將其類比為Okta式身分治理服務疌加AI管理層，Cybozu官方則強調將以「情シス向け」易用性做出差異化。由於首波僅限千人以上企業且需事前申請，短期內不直接進入Ragic主力的中小企業市場，但反映出同業開始把「企業導入AI之前先解決治理與存取控管」當成獨立可發展的戰場——與Ragic「配置時即內建護欄」的一次性設定路線形成對比，Orito選擇另立產品、疌加一層治理基礎設施，而非把治理直接做進kintone的設定流程裡。",
+      "watch": "後續觀察：Orito是否會隨使用規模擴大而下放到中小企業市場；以及kintone本體（而非Orito獨立產品）是否會在2027年2月「プロセスAIエージェント」正式上線時，把類似的治理機制直接整合進kintone的設定介面。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果持續出現「Don't just ask AI. Deploy it.」等候選標語，但來源疑為title標籤或子頁、非首頁即時截取，與基準不一致也無法直接驗證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋確認notion.com目前頁面同時帶有頁面標題「Where teams and agents Think together.」與主標語「The AI workspace that works for you.」，兩者並存於同一版本，與既有基準一致。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果出現產品頁文案「You lead. Agents act.」等候選版本，但缺乏首頁即時截取佐證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認smartsheet.com首頁標語仍為「Intelligent Work Management with AI at its core」，與既有基準一致。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋未能直接命中kintone.cybozu.co.jp最新首頁內容，亦未發現推翻基準的證據，暫維持unchanged；Orito 12/1限定上線後，建議下期優先直接複查首頁是否反映新產品線。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認odoo.com首頁仍沿用「All your business on one platform.」，與既有基準一致。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Airtable",
+      "title": "Fall Release: Omni 2.0, Airtable Canvas, a bigger MCP, agent audit logs, and upcoming agent permissions",
+      "url": "https://community.airtable.com/announcements-6/fall-release-omni-2-0-airtable-canvas-a-bigger-mcp-agent-audit-logs-and-upcoming-agent-permissions-48850",
+      "note": "確認Airtable Agent Permissions本期仍為「即將推出」狀態，未查到正式GA公告，與上期報導狀態相同"
+    },
+    {
+      "comp": "Airtable",
+      "title": "Airtable homepage",
+      "url": "https://www.airtable.com/",
+      "note": "首頁候選標語本期持續與基準不一致但無法直接驗證，暫維持unchanged"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion homepage",
+      "url": "https://www.notion.com/",
+      "note": "確認首頁頁面標題與主標語同時存在、並非前後更替關係，與既有基準一致"
+    },
+    {
+      "comp": "monday.com",
+      "title": "AI 2026: what's new and what's coming",
+      "url": "https://community.monday.com/announcements-updates/post/ai-2026-what-s-new-and-what-s-coming-e3eAFIThvO1cust",
+      "note": "確認Sidekick／Vibe／Agent Factory本期查無新進展，內容仍為先前已發表版本"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet supports Claude auto-connect, giving teams instant access to Smartsheet in Claude",
+      "url": "https://www.smartsheet.com/content-center/news/smartsheet-supports-claude-auto-connect-giving-teams-instant-access-smartsheet",
+      "note": "支持本期收錄訊號：確認Claude Auto-Connect於2026/12/01正式上線、適用方案與運作方式"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet Claude Auto-Connect Puts IT in Control of AI Access",
+      "url": "https://futurumgroup.com/?p=99470",
+      "note": "交叉驗證Claude Auto-Connect的GA日期、權限延續機制與分析師解讀"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet homepage",
+      "url": "https://www.smartsheet.com/",
+      "note": "確認首頁標語本期與既有基準一致"
+    },
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、人とAIを管理する新製品「Orito」発表　kintoneに次ぐ柱へ",
+      "url": "https://news.mynavi.jp/techplus/article/20261113-5309790/",
+      "note": "支持本期收錄訊號：確認Orito定位、12/1限定發布對象（簽約員工數1,000人以上且事前申請）"
+    },
+    {
+      "comp": "Kintone",
+      "title": "これってサイボウズ製品？　新サービス「Orito」とは何者だ",
+      "url": "https://ascii.jp/elem/000/004/456/4456817/",
+      "note": "交叉驗證Orito產品定位、產業將其類比Okta式身分治理服務的市場評論"
+    },
+    {
+      "comp": "Odoo",
+      "title": "Odoo — All your business on one platform",
+      "url": "https://www.odoo.com/",
+      "note": "確認odoo.com首頁標語本期與既有基準一致；Odoo 20官方release notes與pricing頁面本期搜尋仍未能直接命中GA狀態與計價細節"
+    },
+    {
+      "comp": "LLM",
+      "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+      "url": "https://claude.com/blog/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+      "note": "確認Claude Sheets與互動式連接器（含Notion、Smartsheet、monday.com開啟方式）為11月已發表舊功能，本期查無後續延伸，且未見市場將其與no-code平台比較視為取代威脅，故不收錄"
+    }
+  ]
+}
