@@ -1,0 +1,189 @@
+{
+  "week": "2026-W51",
+  "range": "2026/12/08–2026/12/14",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：訊號稀少的觀察週——Smartsheet分發策略延伸至Gemini、Notion補充會議記錄功能，其餘競品全數持平",
+    "body": "本期（2026/12/08–2026/12/14）執行環境對外部網域的WebFetch請求持續回傳DNS層級的環境性阻擋（對照組en.wikipedia.org本次測試亦無法解析），與近期狀況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均以至少兩個獨立來源核對日期與內容後才決定採用或排除。\n\n各項目查核結果：\n\n- <b>Airtable</b>：本期查無新公告，Agent Permissions仍為「即將推出」狀態，與上期一致，不重複收錄。首頁候選標語仍無法直接驗證，暫維持unchanged，持續列入下期優先複查。\n- <b>Notion</b>：notion.com/releases本期查無落於本期窗內的新條目，惟經檢索發現12/1發布的內建AI會議記錄功能「Notetaker」（可轉錄通話、同步行事曆、依筆記套用既有權限），該日期落於上期（W50）觀測窗內但當時未查獲，本期補充收錄並註明時間差。此功能偏向工作空間功能整合，與Ragic核心戰場（no-code資料庫、agent治理、AI建系統）重疊度低。首頁標語確認與基準一致，維持unchanged。\n- <b>monday.com</b>：官方「What's new」、社群公告與Sidekick／Vibe／Agent Factory三項指定關鍵字本期搜尋均查無新進展，與上期一致。首頁標語搜尋未能直接命中精確字串，但內容框架與既有基準（「AI work platform」）一致，暫維持unchanged。\n- <b>Smartsheet</b>：本期查到新進展——Smartsheet於12/9在Google Cloud的Gemini Enterprise agent平台正式上架官方plugin，建立在既有MCP連接器基礎上新增「built-in skills」與Execution Graph，並延續使用者既有權限；官方同時表示MCP連接器現已涵蓋Claude、ChatGPT、Codex、Copilot、Amazon Quick等平台。此為繼11月成為Claude互動式連接器首批夥伴、12月初推出Claude Auto-Connect之後，「分發即護城河」策略首次複製到第二個主要LLM平台，達收錄門檻，列為本期最高優先訊號。另查到Custom Smart Columns（AI依提示自動填值）更新與IDC MarketScape領導者認證，前者為既有Smart Columns功能的欄位層級微調、後者為分析師獎項非產品動作，均未達收錄門檻。首頁標語直接搜尋確認仍為「Intelligent Work Management with AI at its core」，與基準一致，維持unchanged。\n- <b>Kintone</b>：本期查無新產品條目（12/13 kintone API更新為表格欄位API搶先體驗，技術細節層級，未達收錄門檻）。Orito自12/1限定上線後本期查無任何後續進展（擴大資格、定價公告或整合回kintone本體），狀態與上期一致，不重複收錄。首頁標語本期搜尋未能直接確認最新內容，亦未發現推翻基準的證據，暫維持unchanged；Orito後續開放範圍仍列入下期優先複查。\n- <b>Odoo</b>：odoo.com官方release notes本期查無新條目。Odoo 20 GA狀態（2026年9月）為舊聞；第三方報導提及其AI agent功能現需IAP credits付費使用的計價細節，但屬3個月前已發生之舊進展，不列入。查到的新一輪估值數字（約€10B）來源不一致（另有報導為US$5.4B–8.1B），且找不到明確日期的官方公告，未達收錄門檻，列入下期待確認複查。首頁標語直接搜尋確認仍為「All your business on one platform.」，與基準一致，維持unchanged。\n- <b>LLM平台（Claude／ChatGPT／Gemini）</b>：本期依窄篩選量尺逐一檢視三家本期動作——Claude新增Messages API非同步工具、使用政策調整、「Duet」離開研究預覽（定位為個人助理，非建系統工具）；ChatGPT的GPT-6.3模型升級與多項消費端功能、Salesforce外掛（屬CRM資料連接器而非建系統能力）；Gemini agent全球上線、Gemini Enterprise方案GA、Workspace Studio no-code agent builder（Airtable僅作為整合夥伴列出，非被取代對象）——均查無市場明確將其拿來跟no-code平台或傳統ERP比較視為取代威脅的論述，三家均不收錄，屬正常情況。\n\n判讀：本期僅兩則訊號通過收錄門檻，且主題彼此獨立——Smartsheet延續的是「分發即護城河」的既定軸線，把同一套「IT中控授權、全員即用、既有治理延續」的模式從Claude複製到Gemini，顯示這不是單一夥伴關係，而是刻意經營、可規模化複製的分發戰略；Notion的Notetaker則是工作空間功能整合的尋常擴張，不構成對Ragic核心戰場的直接動作。整體而言，本期市場相對平靜，沒有出現新的AI建系統或agent治理層級的重大動作，上期觀察到的「企業AI治理成為獨立戰場」趨勢（Smartsheet Auto-Connect、kintone Orito）本期未見進一步延伸，但Smartsheet把分發範圍擴大到第二個LLM平台，顯示該趨勢仍在持續鋪開，值得下期持續追蹤是否會複製到ChatGPT／Copilot。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證：Smartsheet、Notion、Odoo三家取得對官方頁面內容的直接搜尋確認，與既有基準一致；Airtable、monday.com兩家持續因缺乏可直接截取首頁驗證的佐證而暫維持unchanged，持續列入下期優先複查；Kintone本期搜尋亦未能直接確認首頁最新內容，同樣暫維持unchanged，待Orito後續發展明朗後優先複查。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "訊號分散，無明顯共同主軸",
+      "note": "本週僅兩則訊號且主題不同：Smartsheet將「分發即護城河」策略延伸至Gemini Enterprise平台，延續近期MCP多入口分發趨勢；Notion新增AI會議記錄功能則偏向工作空間功能擴充，與前者無直接關聯，故不歸納單一主軸。"
+    },
+    {
+      "label": "定價風向",
+      "value": "本週無明顯定價動向",
+      "note": "七個追蹤項目本週均無新定價或方案調整公告；Smartsheet新增的Gemini plugin與Custom Smart Columns均未涉及計價變動。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "Smartsheet官方plugin上架Gemini Enterprise agent平台",
+      "note": "延續「分發即護城河」策略，把Claude Auto-Connect模式複製到第二個主要LLM平台，是本期與Ragic核心戰場（MCP整合與分發）重疊度最高的訊號。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "延伸『原生內建、免外加連接器』論述至多平台情境 × 持續列管待確認項目",
+      "note": "Marketing／PR可開始準備「不論員工透過哪個LLM應用操作，Ragic agent治理都原生一致」的對照素材，呼應Smartsheet跨平台分發的鋪開速度；Product／R&D應持續列管Airtable／monday.com首頁標語爭議、kintone Orito後續開放範圍、Odoo新一輪估值傳聞等待確認事項，於下期優先直接查證。"
+    }
+  ],
+  "signals": [
+    {
+      "comp": "Smartsheet",
+      "date": "2026/12/09",
+      "signal": "Smartsheet於Google Cloud的Gemini Enterprise agent平台正式上架官方plugin，建立在既有MCP連接器基礎上，新增「built-in skills」讓Gemini agent能自動選用正確的Smartsheet工具，並搭配Execution Graph提供情境資訊；操作仍沿用使用者既有Smartsheet權限，狀態／日期／負責人等變更需經審核才會寫回。Smartsheet官方同時表示其MCP連接器現已涵蓋Claude、ChatGPT、Codex、Copilot與Amazon Quick等平台。",
+      "theme": "MCP分發・多平台擴張",
+      "read": "延續11月成為Claude互動式連接器首批夥伴、12月初推出Claude Auto-Connect之後的「分發即護城河」策略，Smartsheet把同一套打法複製到第二個主要LLM平台——顯示這不是單一平台合作個案，而是刻意經營的多入口分發戰略，目標是讓自己成為任何LLM應用裡最好用的資料來源，而不只依附單一廠商。",
+      "impact": "Smartsheet持續用外加連接器的方式，在多個LLM應用裡模擬出Ragic原生就具備的「免部署、權限不中斷」體驗，且正把範圍從Claude擴大到Gemini，分發面持續擴張。建議Product／R&D追蹤Smartsheet是否依官方說法把同套plugin模式複製到ChatGPT／Copilot；Marketing／PR可持續強化「原生內建、不需依賴外部LLM訂閱即可達成同等治理層級」的論述，並開始準備「多平台情境下仍保有單一原生agent」的對照素材。",
+      "attention_index": 3
+    },
+    {
+      "comp": "Notion",
+      "date": "2026/12/01",
+      "signal": "Notion於notion.com/releases（2026/12/01）發布內建AI會議記錄功能「Notetaker」：可轉錄Zoom／Google Meet通話與語音備忘錄、自動同步行事曆、辨識不同發言者，並依筆記層級套用既有存取權限；官方定位為「不是另一個app、不是另一筆費用」，直接整合進既有工作空間。此功能發布日落在上期（2026-W50，2026/12/01–2026/12/07）觀測窗內，惟上期檢索未能查獲，本期經WebSearch確認後補充收錄，特此註明時間差。",
+      "theme": "工作空間功能整合",
+      "read": "Notion持續把周邊生產力工具（此次是會議記錄）直接整合進既有工作空間，用「少裝一個app、少付一筆錢」的訴求鞏固其作為企業資訊入口的地位，屬於workspace平台化慣用打法的延伸，而非直接命中no-code資料庫或AI agent治理等Ragic核心戰場。",
+      "impact": "與Ragic核心戰場（零部署agent治理、AI建立系統）重疊度低，不建議列為優先應對項目，但可留意Notion是否持續把更多外部工具功能內建化、進一步鞏固其「一站式工作空間」敘事，間接影響中小企業評估平台選擇時的「工具整合度」考量。",
+      "attention_index": 2
+    }
+  ],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>強化跨平台原生治理論述：</b>Smartsheet把Claude Auto-Connect模式複製到Gemini，顯示「分發即護城河」策略已從單一合作擴大為可規模化複製的多平台鋪開；Ragic可提前準備「無論員工透過哪個LLM應用操作，治理層級都原生一致、不需逐一外接」的論述素材，避免等競品鋪滿多平台後才被動回應。",
+        "<b>以Notion Notetaker為例，強化「單一平台已內建」敘事：</b>Notion持續把周邊工具（如會議記錄）收進既有工作空間以減少客戶另外採購的app與費用，Ragic可同步盤點自身哪些常被客戶外購的工具（如簽核、報表）已原生內建，作為同類型「少一筆費用」的對照素材。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>追蹤Smartsheet是否複製Gemini plugin模式到ChatGPT／Copilot：</b>官方已表示MCP連接器涵蓋多平台，下期應確認是否有對應Claude Auto-Connect等級的「免個人登入、全員即用」深度整合在其他平台跟進。",
+        "<b>既有待確認事項持續列管：</b>Airtable／monday.com首頁候選標語爭議、kintone Orito後續開放範圍、Odoo新一輪估值數字（約€10B，來源不一致）均延續待確認狀態，下期應優先直接查證。",
+        "<b>評估Notion Notetaker是否影響中小企業採購評估邏輯：</b>雖與Ragic核心戰場重疊度低，但可觀察此類「工具整合度」訴求是否開始出現在客戶比較競品時的考量因素中。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "Smartsheet「分發即護城河」策略從Claude複製到Gemini：規模化鋪開的訊號",
+      "body": "自2026年2月推出首個Claude MCP連接器以來，Smartsheet已連續五度強化與LLM平台的整合深度——3月MCP Server正式商用、11月成為Claude互動式連接器首批夥伴、12月1日推出Claude Auto-Connect（IT一次授權、全員免登入即用），12月9日再進一步把同一套思路複製到Gemini Enterprise agent平台：plugin建立在既有MCP連接器上，新增built-in skills與Execution Graph，並延續使用者既有權限。官方同時公開表示其MCP連接器已涵蓋Claude、ChatGPT、Codex、Copilot、Amazon Quick等平台，顯示這是一套刻意經營、可規模化複製的多入口分發戰略，而非個別合作案。",
+      "watch": "後續觀察：Smartsheet是否會推出對等Claude Auto-Connect等級的「免個人登入、全員即用」深度整合在Gemini或其他平台跟進；以及這套「分發即護城河」打法是否開始被Airtable、monday.com等其他競品效仿。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "Notion Notetaker：工作空間持續吸收周邊工具的慣用打法",
+      "body": "Notion於12月1日發布內建AI會議記錄功能「Notetaker」，可轉錄Zoom／Google Meet通話與語音備忘錄、自動同步行事曆、辨識發言者，並依筆記層級套用既有存取權限，官方明確定位為「不是另一個app、不是另一筆費用」。這延續Notion一貫的workspace平台化策略：持續把客戶原本需要另外採購的周邊生產力工具（如本次的會議記錄）直接收進既有工作空間，用「工具整合度」與「少一筆費用」鞏固自身作為企業資訊入口的地位。與Ragic核心戰場（no-code資料庫核心、AI agent部署與治理、AI建立系統）重疊度低，屬於workspace層級的功能擴張，而非直接的agent治理或建系統動作。",
+      "watch": "後續觀察：Notion是否持續把更多周邊生產力工具收進工作空間；以及此類「工具整合度」訴求是否開始被市場拿來與no-code資料庫平台直接比較——若出現此論述，需重新評估是否觸及Ragic核心戰場。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果持續出現「All your teams, all their workflows—connected in one workspace」「Don't just ask AI. Deploy it.」等候選標語，但均缺乏可直接截取首頁驗證的佐證，與基準不一致也無法確認，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋確認notion.com首頁主標語仍為「The AI workspace that works for you.」，與既有基準一致。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果未能直接命中精確首頁字串，但官方新聞稿與產品頁內容框架與既有基準（AI work platform／people & agents）一致，未發現推翻基準的證據，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認smartsheet.com首頁標語仍為「Intelligent Work Management with AI at its core」，與既有基準一致。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋未能直接命中kintone.cybozu.co.jp最新首頁內容，亦未發現推翻基準的證據，暫維持unchanged；Orito後續開放範圍可能影響首頁文案，列入下期優先複查。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期直接搜尋確認odoo.com首頁仍沿用「All your business on one platform.」，與既有基準一致。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet launches plugin for Google Cloud's Gemini agent",
+      "url": "https://itwire.com/business-it-news/cloud/smartsheet-launches-plugin-for-google-cloud-s-gemini-agent",
+      "note": "支持本期收錄訊號：確認Gemini Enterprise plugin上架日期（12/9）與功能內容"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet Launches Plugin for Google Cloud's Gemini Agent",
+      "url": "https://www.morningstar.com/news/business-wire/20261208194627/smartsheet-launches-plugin-for-google-clouds-gemini-agent",
+      "note": "交叉驗證官方新聞稿內容與MCP連接器涵蓋平台清單（含Claude、ChatGPT、Codex、Copilot、Amazon Quick）"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet launches Gemini plugin for live work data",
+      "url": "https://itbrief.asia/story/smartsheet-launches-gemini-plugin-for-live-work-data",
+      "note": "第三方交叉驗證plugin技術細節（built-in skills、Execution Graph）與權限延續機制"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet homepage",
+      "url": "https://www.smartsheet.com/",
+      "note": "確認首頁標語本期與既有基準一致"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion Releases — December 1, 2026",
+      "url": "https://www.notion.com/releases/2026-12-01",
+      "note": "支持本期收錄訊號：官方原始公告，確認Notetaker發布日期與功能內容（日期落於上期窗內，本期補充收錄）"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion launches built-in AI notetaker, bringing meeting notes directly into the workspace",
+      "url": "https://alternativeto.net/news/2026/12/notion-launches-built-in-ai-notetaker-bringing-meeting-notes-directly-into-the-workspace/",
+      "note": "交叉驗證Notetaker功能描述與市場報導角度"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion homepage",
+      "url": "https://www.notion.com/",
+      "note": "確認首頁標語本期與既有基準一致"
+    },
+    {
+      "comp": "Airtable",
+      "title": "Fall Release: Omni 2.0, Airtable Canvas, a bigger MCP, agent audit logs, and upcoming agent permissions",
+      "url": "https://www.airtable.com/articles/fall-release",
+      "note": "確認Airtable本期查無新公告，Agent Permissions仍為先前「即將推出」狀態，與上期報導一致"
+    },
+    {
+      "comp": "monday.com",
+      "title": "monday.com unveils platform-wide AI shift: the work execution era arrives",
+      "url": "https://monday.com/p/press-release/monday-com-unveils-platform-wide-ai-shift-the-work-execution-era-arrives/",
+      "note": "確認Sidekick／Vibe／Agent Factory本期查無新進展，內容框架與既有基準一致"
+    },
+    {
+      "comp": "Odoo",
+      "title": "Odoo homepage",
+      "url": "https://www.odoo.com/",
+      "note": "確認首頁標語本期與既有基準一致；官方release notes本期查無新條目"
+    }
+  ]
+}
