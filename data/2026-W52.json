@@ -1,0 +1,231 @@
+{
+  "week": "2026-W52",
+  "range": "2026/12/15–2026/12/21",
+  "markets": "Global / TW",
+  "competitors": ["Airtable", "Notion", "monday.com", "Smartsheet", "Kintone", "Odoo", "LLM"],
+  "conclusion": {
+    "title": "本周市場結論：訊號稀少的觀察週——Notion推出Custom Blocks觸及「AI建介面」戰場，其餘競品全數持平",
+    "body": "本期（2026/12/15–2026/12/21）執行環境對外部網域的WebFetch請求再度回傳DNS層級的環境性阻擋（對照組en.wikipedia.org本次測試亦無法解析，與欲查核的競品官方網域同樣失敗），與近數期狀況相同，判定為環境性中斷、非個別網站封鎖。本期全面改以WebSearch多輪交叉查證，每則候選訊號均以至少兩個獨立來源核對日期與內容後才決定採用或排除。\n\n各項目查核結果：\n\n- <b>Airtable</b>：本期查無新公告。官方newsroom與community本期僅有11月中旬發佈的年末Solve Exchange活動資訊，無產品動作；上期提及的Agent Permissions「即將推出」狀態本期查無後續進展，不重複收錄。首頁候選標語本期搜尋出現「All your teams, all their workflows—connected in one workspace」與「Introducing a new product from Airtable」（指向Superagent）等多個版本，與既有基準「Airtable is the system of record for your workflows, data, and agents」均不一致但也缺乏可直接確認何者為現行版本的佐證，延續上期做法暫維持unchanged，持續列入下期優先複查。\n- <b>Notion</b>：本期查到新進展——Notion於notion.com/releases（官方頁面標記2026/12/16）發布「Custom Blocks」beta功能：使用者可透過Notion Agent或外部coding agent（如Claude Code、Codex），搭配官方發布的ntn CLI與Custom Blocks SDK，在既有Notion資料上建立三種形式的自訂介面——頁面內區塊、資料庫自訂檢視、或全螢幕自訂頁面，區塊讀寫資料時套用檢視者既有權限、並在獨立沙盒中執行。第三方部落格與開發者社群報導顯示此功能最早於12月8–9日左右已對外曝光，官方release頁面日期較晚，兩者日期略有出入，但均落於本期（含剛結束的上期）觀測窗內，故本期收錄並於訊號中註明日期落差。目前僅開放Business／Enterprise方案且需開啟Workers功能，手機僅能檢視、尚不能建立或編輯。達收錄門檻，列為本期最高優先訊號。\n- <b>monday.com</b>：官方「What's new」、社群公告與Sidekick／Vibe／Agent Factory三項指定關鍵字本期搜尋均查無落於本期窗內的新進展（查到的「12月23日」批次相關更新未標示年份，內容框架與5月「AI Work Platform」轉型後既有敘事一致，判斷非本期新訊號）。首頁標語搜尋出現「From managing work, to doing the work for you」「You lead. Agents act.」等候選版本，與既有基準「The AI Work Platform for People & Agents」不一致但同樣缺乏可直接確認現行版本的佐證，延續上期做法暫維持unchanged。\n- <b>Smartsheet</b>：本期官方新聞稿為IDC MarketScape Worldwide Team Collaboration Applications 2026-2027領導者認證（12/10）與DACH區域副總裁人事任命（12/10），前者為分析師獎項、後者為人事異動，均非產品動作，未達收錄門檻，不重複收錄上期已報導的Gemini Enterprise plugin進展。首頁標語直接搜尋結果仍以「Intelligent Work Management with AI at its core」為最likely現行版本，與基準一致，維持unchanged。\n- <b>Kintone</b>：本期查到新進展——サイボウズ於12/14發表新功能「kintone Touch」，可為kintone應用程式設定平板專用輸入表單，支援QR code掃描與手寫簽名，首波僅提供iPad（iPadOS 26以上）版本，Android平板與iPhone版將陸續推出，定位為減少紙本點檢表／設備巡檢等現場作業轉謄工時。此日期落於上期（2026-W51，2026/12/08–12/14）觀測窗最後一天，當時檢索未能查獲，本期經WebSearch確認後補充收錄，特此註明時間差。功能本身為裝置特化的表單輸入體驗強化，非AI或no-code建構邏輯的核心動作，與Ragic核心戰場重疊度低，列為低關注度的完整性紀錄。12/13的API維護公告（資料表欄位API由搶先體驗轉為先行開放）屬技術細節層級，未達收錄門檻。首頁標語本期搜尋未能直接確認現行內容，亦未發現推翻基準「みんな、つくれる。」的證據，暫維持unchanged。\n- <b>Odoo</b>：odoo.com官方release notes本期查無新條目，Odoo 20 GA（2026年9月）仍為舊聞。上期列入待確認的新一輪估值傳聞（約€10B／US$5.4B–8.1B來源不一致）本期查無任何新報導可供釐清，延續待確認狀態。首頁標語「All your business on one platform.」本期搜尋結果仍將其列為主站現行文案，與基準一致，維持unchanged。\n- <b>LLM平台（Claude／ChatGPT／Gemini）</b>：本期依窄篩選量尺逐一檢視三家本期動作——Claude新增語音觸發任務、系統層聽寫、Quick Write草擬工具、Live Translate即時翻譯（12/17，消費端生產力功能）；ChatGPT將Chat與Work頁籤合併為單一介面並新增自動切換高階推理模式（12/14）、GPT-6.3 Astra模型升級（12/11）、健康紀錄串接、報稅小幫手Tax Checkup等多項消費端功能；Gemini於Gemini app新增獨立「Agent」頁籤的消費端個人助理（12/14，可操作Gmail／日曆／雲端硬碟並串連現實世界服務如訂位購物）與Gemini Live新版模型升級——均查無市場明確將其拿來跟no-code平台或傳統ERP比較、視為取代威脅的論述，且三者性質均偏消費端助理或模型能力提升，與「AI建立系統／App」或「agent部署治理」兩個核心戰場均無直接關聯，三家均不收錄，屬正常情況。\n\n判讀：本期僅兩則訊號通過收錄門檻，且優先層級明顯不對等——Notion的Custom Blocks直接命中Ragic核心戰場「AI建立系統／App」：讓使用者透過AI agent或工程工具在既有資料上生成自訂介面（資料庫檢視、互動工具、獨立頁面），但其技術門檻（需要Business／Enterprise方案、啟用Workers、搭配ntn CLI與SDK，深度客製仍倚賴coding agent）與Ragic「零部署、拖拉＋自然語言、非工程師可配置」的路線明顯不同，顯示即使是workspace類平台也開始往「AI生成介面」方向擴張，但執行方式仍偏工程導向、未真正降低操作門檻，這正是Ragic可持續強化論述的切入點。kintone Touch則屬裝置特化的表單輸入體驗強化，與上述戰場無直接關聯，僅作完整性紀錄。整體而言本期市場相對平靜，上期觀察到的「企業AI治理成為獨立戰場」趨勢（Smartsheet多平台分發、kintone Orito）本期未見新進展，惟Notion從workspace功能整合（Notetaker）一步步走向「AI生成自訂介面」，值得下期持續追蹤其是否放寬方案限制、簡化建置門檻。\n\n定位觀察部分，六家有homepage來源的競品本週經WebSearch交叉查證：Notion、Smartsheet、Odoo三家取得對官方頁面內容的直接搜尋確認，與既有基準一致；Airtable、monday.com兩家本期搜尋均出現與基準不一致的候選標語，但因缺乏可直接截取首頁驗證的佐證，暫維持unchanged，持續列入下期優先複查；Kintone本期搜尋亦未能直接確認首頁最新內容，同樣暫維持unchanged。"
+  },
+  "kpis": [
+    {
+      "label": "本周主軸",
+      "value": "訊號分散，無明顯共同主軸",
+      "note": "本週僅兩則訊號且主題與優先層級均不對等：Notion Custom Blocks直接命中「AI建立系統／App」核心戰場，kintone Touch則為裝置特化表單輸入的完整性紀錄，兩者無直接關聯，故不歸納單一主軸。"
+    },
+    {
+      "label": "定價風向",
+      "value": "本週無明顯定價動向",
+      "note": "七個追蹤項目本週均無新定價或方案調整公告；Notion Custom Blocks雖限定Business／Enterprise方案，但未涉及額外計價變動。"
+    },
+    {
+      "label": "最高優先訊號",
+      "value": "Notion推出Custom Blocks（beta）：AI／coding agent在既有資料上建自訂介面",
+      "note": "讓使用者透過Notion Agent或coding agent，在既有工作空間資料上生成自訂區塊、資料庫檢視或全螢幕頁面，直接觸及Ragic核心戰場「AI建立系統／App」，但執行方式仍偏工程導向。"
+    },
+    {
+      "label": "Ragic 應對焦點",
+      "value": "強化『非工程師可配置、免CLI』差異化論述 × 持續列管待確認項目",
+      "note": "Marketing／PR可準備「無須開發方案、無須CLI／SDK，一句話即可生成堪用介面」的對照素材，呼應Notion Custom Blocks仍倚賴工程工具的現況；Product／R&D應持續列管Airtable／monday.com首頁標語爭議、Odoo新一輪估值傳聞等待確認事項，於下期優先直接查證。"
+    }
+  ],
+  "signals": [
+    {
+      "comp": "Notion",
+      "date": "2026/12/16",
+      "signal": "Notion發布「Custom Blocks」beta功能（官方release頁面標記2026/12/16；第三方部落格與開發者社群報導顯示最早於12/8–9日左右已對外曝光，兩者日期略有出入，惟均落於本期或剛結束的上期觀測窗內）：使用者可用Notion Agent描述需求，或透過外部coding agent（如Claude Code、Codex）搭配官方ntn CLI與Custom Blocks SDK，在既有Notion工作空間資料上建立三種形式的自訂介面——頁面內自訂區塊、資料庫自訂檢視、或全螢幕自訂頁面。區塊讀寫資料時套用檢視者既有權限、在獨立沙盒中執行，部署透過Notion Worker完成。目前限定Business／Enterprise方案且須開啟Workers功能，手機僅能檢視已部署的自訂介面，尚不能建立或編輯；用Notion AI建置消耗既有AI credits，beta期間Workers執行額度另外免費。",
+      "theme": "AI建介面・資料視覺化",
+      "read": "Notion持續從「workspace功能整合」（如上期的Notetaker會議記錄）進一步往「用AI在既有資料上生成自訂介面」擴張，顯示workspace類平台開始正面切入no-code建構領域，而非僅止於周邊工具內建化。但其執行路徑仍高度倚賴工程工具（CLI、SDK、coding agent、獨立沙盒部署），且限定企業方案，與單純「跟AI說一句話就生成堪用系統」的門檻式威脅不同，更接近「給工程師／進階使用者的客製化框架」。",
+      "impact": "與Ragic核心戰場「AI建立系統／App」有直接重疊，但執行門檻差異明顯：Ragic強調零部署、拖拉介面＋自然語言、非工程師可一次設定全公司共用；Notion Custom Blocks目前仍需企業方案、CLI工具與沙盒部署，深度客製更倚賴coding agent協助撰寫程式碼。建議Marketing／PR可直接以此作為「免工程、免CLI」差異化論述的具體對照案例；Product／R&D應持續追蹤該功能是否放寬方案限制、簡化至純自然語言即可操作，一旦簡化門檻，威脅層級需重新評估拉高。",
+      "attention_index": 3
+    },
+    {
+      "comp": "Kintone",
+      "date": "2026/12/14",
+      "signal": "サイボウズ於2026/12/14發表kintone新功能「kintone Touch」：可為kintone應用程式設定平板專用輸入表單，支援QR code掃描與手寫簽名等現場作業情境，首波僅提供iPad（iPadOS 26以上）版本（標準課程以上方案適用），Android平板與iPhone版將陸續推出，官方定位為減少紙本點檢表、設備巡檢、進出貨與庫存等現場轉謄紙本資料的工時。此日期落於上期（2026-W51，2026/12/08–12/14）觀測窗最後一天，當時檢索未能查獲，本期經WebSearch確認後補充收錄，特此註明時間差。",
+      "theme": "平板輸入表單",
+      "read": "延續kintone一貫針對日系中小企業現場作業（設備巡檢、進出貨管理）情境做垂直深化的策略，屬於裝置特化的表單輸入體驗強化，非AI驅動或no-code建構邏輯本身的動作。",
+      "impact": "與Ragic核心戰場（no-code資料庫核心、AI agent、AI建立系統）重疊度低，不建議列為優先應對項目，僅作為kintone本期動態的完整性紀錄；可留意kintone是否持續針對現場／工業型應用場景做裝置層級深化，作為中小企業現場管理類客戶比較時的參考因素。",
+      "attention_index": 1
+    }
+  ],
+  "implications": [
+    {
+      "team": "Marketing / PR",
+      "items": [
+        "<b>以Notion Custom Blocks為對照案例，強化免工程論述：</b>Notion讓使用者在既有資料上建自訂介面，但仍需Business／Enterprise方案、CLI工具與coding agent協助；Ragic可準備「無須開發方案、無須CLI／SDK，拖拉＋一句話即可生成堪用系統，非工程師也能完成」的對照素材，凸顯zero-deployment差異化。",
+        "<b>持續盤點workspace類平台的功能擴張速度：</b>Notion近兩期分別往「周邊工具內建化」（Notetaker）與「AI建自訂介面」（Custom Blocks）兩個方向擴張，建議建立持續追蹤機制，提前準備對應論述素材，避免被動回應。"
+      ]
+    },
+    {
+      "team": "Product / R&D 提問",
+      "items": [
+        "<b>追蹤Notion Custom Blocks是否放寬方案限制、簡化操作門檻：</b>目前限定企業方案且倚賴CLI／coding agent，下期應確認是否擴大至一般方案或進一步簡化為純自然語言操作，一旦簡化需重新評估威脅層級。",
+        "<b>既有待確認事項持續列管：</b>Airtable／monday.com首頁候選標語爭議、Odoo新一輪估值數字（約€10B，來源不一致）均延續待確認狀態，下期應優先直接查證。",
+        "<b>評估kintone裝置特化表單策略是否擴散：</b>kintone Touch鎖定現場作業情境，可觀察是否有其他競品跟進推出類似的平板／行動裝置專用輸入體驗，作為中小企業現場管理類客群評估時的考量因素。"
+      ]
+    }
+  ],
+  "deepdives": [
+    {
+      "tag": "DEEP DIVE ▸ 01",
+      "title": "Notion Custom Blocks：從「功能內建化」走向「AI建自訂介面」，但門檻仍偏工程導向",
+      "body": "Notion於12月中旬發布Custom Blocks beta，讓使用者可透過Notion Agent描述需求，或用coding agent（如Claude Code、Codex）搭配官方新發布的ntn CLI與Custom Blocks SDK，在既有工作空間資料上建立三種形式的自訂介面：頁面內區塊、資料庫自訂檢視、全螢幕自訂頁面。區塊讀寫資料時套用檢視者既有權限、於獨立沙盒中執行，透過Notion Worker部署。這是繼11月底／12月初Notetaker會議記錄功能之後，Notion連續第二期推出的重要產品動作，顯示其策略重心正從「把周邊工具收進工作空間」延伸到「讓使用者在既有資料上生成客製化介面」，正面切入no-code建構領域。但目前限定Business／Enterprise方案、須開啟Workers功能，手機僅能檢視、深度客製仍高度倚賴coding agent協助撰寫程式碼，SDK本身甚至仍標示為alpha階段，整體執行路徑偏向「給工程師／進階使用者的客製化框架」，而非真正降低操作門檻的大眾化no-code體驗。",
+      "watch": "後續觀察：Notion是否放寬方案限制至一般方案、是否簡化為純自然語言即可操作（不需CLI／SDK）、SDK是否轉為正式穩定版本；以及此功能上線後，市場論述是否開始把Notion拿來跟Airtable等傳統no-code資料庫平台直接比較。"
+    },
+    {
+      "tag": "DEEP DIVE ▸ 02",
+      "title": "kintone Touch：裝置特化表單，kintone現場作業情境深化的延續動作",
+      "body": "サイボウズ於12月14日發表「kintone Touch」，可為kintone應用程式設定平板專用輸入表單，支援QR code掃描與手寫簽名，首波僅提供iPad（iPadOS 26以上，標準課程以上方案）版本，Android平板與iPhone版將陸續推出。官方定位鎖定設備巡檢、進出貨與庫存管理、安全風險管理等需要將紙本資料轉謄數位化的現場作業情境，延續kintone長期針對日本中小企業現場管理場景做垂直深化的策略方向。此功能發布日落於上期觀測窗最後一天，當時檢索未能查獲，本期經WebSearch補充收錄。與Ragic核心戰場（no-code資料庫、AI agent、AI建立系統）重疊度低，列為完整性紀錄而非優先應對項目。",
+      "watch": "後續觀察：Android平板與iPhone版本的後續開放時程；以及kintone是否持續針對現場／工業型應用場景推出更多裝置層級的輸入體驗深化功能，作為kintone在台灣現場管理類客群布局的參考指標。"
+    }
+  ],
+  "positioning_watch": [
+    {
+      "comp": "Airtable",
+      "status": "unchanged",
+      "headline": "Airtable is the system of record for your workflows, data, and agents",
+      "cta": "Start building for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果出現「All your teams, all their workflows—connected in one workspace」及指向Superagent的「Introducing a new product from Airtable」等候選版本，均與既有基準不一致，但缺乏可直接截取首頁驗證的佐證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Notion",
+      "status": "unchanged",
+      "headline": "The AI workspace that works for you.",
+      "cta": "Get Notion free / Request a demo",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋確認notion.com首頁主標語仍為「The AI workspace that works for you.」，與既有基準一致。"
+    },
+    {
+      "comp": "monday.com",
+      "status": "unchanged",
+      "headline": "The AI Work Platform for People & Agents",
+      "cta": "Get Started / Contact sales",
+      "note": "本週無變動。WebFetch本次環境性中斷；搜尋結果出現「From managing work, to doing the work for you」「You lead. Agents act.」等候選版本，均與既有基準不一致，但缺乏可直接截取首頁驗證的佐證，暫維持unchanged，持續列入下期優先複查。"
+    },
+    {
+      "comp": "Smartsheet",
+      "status": "unchanged",
+      "headline": "Intelligent Work Management with AI at its core",
+      "cta": "Watch a demo / Try Smartsheet for free",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋結果仍將此標語列為smartsheet.com現行首頁文案，與既有基準一致。"
+    },
+    {
+      "comp": "Kintone",
+      "status": "unchanged",
+      "headline": "みんな、つくれる。",
+      "cta": "アプリ作成体験 / 30日間無料お試し / 導入相談",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋未能直接命中kintone.cybozu.co.jp最新首頁內容，亦未發現推翻基準的證據，暫維持unchanged。"
+    },
+    {
+      "comp": "Odoo",
+      "status": "unchanged",
+      "headline": "All your business on one platform.",
+      "cta": "Start now - It's free / Meet an advisor",
+      "note": "本週無變動。WebFetch本次環境性中斷；本期搜尋結果仍將此標語列為odoo.com主站現行文案，與既有基準一致。"
+    }
+  ],
+  "sources": [
+    {
+      "comp": "Notion",
+      "title": "Releases — Now in beta: Custom Blocks (2026-12-16)",
+      "url": "https://www.notion.com/releases/2026-12-16",
+      "note": "支持本期收錄訊號：官方release頁面，確認Custom Blocks beta發布與日期標記"
+    },
+    {
+      "comp": "Notion",
+      "title": "Create custom blocks in Notion (beta)",
+      "url": "https://www.notion.com/help/custom-blocks",
+      "note": "官方說明文件，確認方案限制（Business／Enterprise）、權限模型與沙盒執行機制"
+    },
+    {
+      "comp": "Notion",
+      "title": "Custom blocks quickstart",
+      "url": "https://developers.notion.com/custom-blocks/quickstart",
+      "note": "官方開發文件，確認ntn CLI與Custom Blocks SDK的建置流程"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion Custom Blocks Beta: Build Code-Powered Blocks, Database Views and Pages",
+      "url": "https://matthiasfrank.de/en/notion-updates/notion-custom-blocks-beta-build-code-powered-blocks-database-views-and-pages/",
+      "note": "交叉驗證功能細節與較早的曝光日期（約12/8–9），與官方release頁面日期略有出入"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion Custom Blocks Are in Beta: Your Coding Agent Can Now Build Interfaces on Live Workspace Data",
+      "url": "https://dev.to/paullovelace/notion-custom-blocks-are-in-beta-your-coding-agent-can-now-build-interfaces-on-live-workspace-data-816",
+      "note": "第三方交叉驗證：coding agent建置流程與SDK仍為alpha階段的說明"
+    },
+    {
+      "comp": "Notion",
+      "title": "Notion homepage",
+      "url": "https://www.notion.com/",
+      "note": "確認首頁標語本期與既有基準一致"
+    },
+    {
+      "comp": "Kintone",
+      "title": "サイボウズ、kintoneアプリにタブレット専用の入力フォームを設定できる「kintone Touch」をリリース",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2164557.html",
+      "note": "支持本期收錄訊號：確認kintone Touch發布日期（12/14）與功能內容"
+    },
+    {
+      "comp": "Kintone",
+      "title": "kintone Touch（iPad向け）に関する記事",
+      "url": "https://dxmagazine.jp/sn/dxm-261206-kintonetouchipad/",
+      "note": "交叉驗證kintone Touch提供範圍（iPadOS 26以上、標準課程以上方案）與用途情境"
+    },
+    {
+      "comp": "Kintone",
+      "title": "kintone Touch関連記事",
+      "url": "https://enterprisezine.jp/article/detail/25723",
+      "note": "第三方交叉驗證kintone Touch功能描述與對象ライセンス"
+    },
+    {
+      "comp": "Airtable",
+      "title": "Fall Release: Omni 2.0, Airtable Canvas, a bigger MCP, agent audit logs, and upcoming agent permissions",
+      "url": "https://www.airtable.com/articles/fall-release",
+      "note": "確認Airtable本期查無新公告，Agent Permissions仍為先前「即將推出」狀態，與上期報導一致"
+    },
+    {
+      "comp": "monday.com",
+      "title": "monday.com Goes All In on AI: From Work Management Platform to AI Work Platform",
+      "url": "https://ir.monday.com/news-and-events/news-releases/news-details/2026/monday-com-Goes-All-In-on-AI-From-Work-Management-Platform-to-AI-Work-Platform/",
+      "note": "確認Sidekick／Vibe／Agent Factory本期查無新進展，內容框架與5月轉型後既有基準一致"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet Named a Leader in the IDC MarketScape Worldwide Team Collaboration Applications 2026-2027 Vendor Assessment",
+      "url": "https://www.smartsheet.com/content-center/news/smartsheet-named-leader-idc-marketscape-worldwide-team-collaboration",
+      "note": "確認本期為分析師獎項而非產品動作，未達收錄門檻，不重複收錄上期Gemini plugin進展"
+    },
+    {
+      "comp": "Smartsheet",
+      "title": "Smartsheet homepage",
+      "url": "https://www.smartsheet.com/",
+      "note": "確認首頁標語本期與既有基準一致"
+    },
+    {
+      "comp": "Odoo",
+      "title": "Odoo homepage",
+      "url": "https://www.odoo.com/",
+      "note": "確認首頁標語本期與既有基準一致；官方release notes本期查無新條目"
+    },
+    {
+      "comp": "LLM",
+      "title": "Anthropic adds voice tasks, dictation and live translation to Claude",
+      "url": "https://letsdatascience.com/news/anthropic-adds-voice-tasks-dictation-and-live-translation-to-6ea2aa1f",
+      "note": "確認Claude本期動作為消費端生產力功能，未查獲市場視為威脅no-code平台或ERP的論述，窄篩選不收錄"
+    },
+    {
+      "comp": "LLM",
+      "title": "ChatGPT release notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "note": "確認ChatGPT本期動作（Chat/Work合併、GPT-6.3 Astra等）均為消費端功能，窄篩選不收錄"
+    },
+    {
+      "comp": "LLM",
+      "title": "Google launches Gemini agent for personal use in four countries",
+      "url": "https://letsdatascience.com/news/google-launches-gemini-agent-for-personal-use-in-four-countr-809d1086",
+      "note": "確認Gemini本期新Agent頁籤為消費端個人助理定位，非no-code建構工具，窄篩選不收錄"
+    }
+  ]
+}
